@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- TEMPLATE: copy this file, rename to [slug].html, update meta + content -->
+
+<!-- [META] Replace placeholders below -->
+<title>Mengapa HCMS Sering Gagal di Perusahaan Indonesia · Rangga Irawan Prasetyo</title>
+<meta name="description" content="Investasi puluhan miliar di sistem HR yang akhirnya hanya dipakai 30 persen. Akar masalahnya bukan teknologi, tapi cara kita salah menerjemahkan kebutuhan bisnis ke dalam arsitektur sistem.">
+<meta name="author" content="Rangga Irawan Prasetyo">
+<meta property="og:title" content="Mengapa HCMS Sering Gagal di Perusahaan Indonesia">
+<meta property="og:description" content="Investasi puluhan miliar di sistem HR yang akhirnya hanya dipakai 30 persen. Akar masalahnya bukan teknologi, tapi cara kita salah menerjemahkan kebutuhan bisnis ke dalam arsitektur sistem.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ranggairawan.com/articles/mengapa-hcms-sering-gagal.html">
+<meta property="og:image" content="https://ranggairawan.com/articles-assets/SLUG/hero.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Mengapa HCMS Sering Gagal di Perusahaan Indonesia">
+<meta name="twitter:description" content="Investasi puluhan miliar di sistem HR yang akhirnya hanya dipakai 30 persen. Akar masalahnya bukan teknologi, tapi cara kita salah menerjemahkan kebutuhan bisnis ke dalam arsitektur sistem.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800;900&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --dark:#0E0E0E;--dark2:#151516;--dark3:#1A1B1D;
+  --cream:#F2EBD9;
+  --teal:#0FA3B1;--teal2:#1ABDC9;
+  --gold:#C4A265;--gold2:#D4B87A;
+  --mid:rgba(242,235,217,.82);
+  --body:rgba(242,235,217,.78);
+  --muted:rgba(242,235,217,.68);
+  --bd:rgba(242,235,217,.08);
+  --bd2:rgba(15,163,177,.25);
+  --ff-serif:'Cormorant Garamond',Georgia,serif;
+  --ff-sans:'Plus Jakarta Sans',system-ui,sans-serif;
+  --ease:cubic-bezier(.22,1,.36,1);
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;overflow-x:hidden}
+body{font-family:var(--ff-sans);background:var(--dark);color:var(--cream);line-height:1.6;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;padding-top:60px}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+
+/* Hide/show by language */
+html[lang="id"] .lang-en,html[lang="en"] .lang-id{display:none}
+.inline{display:inline}
+
+/* NAV */
+.nav{position:fixed;top:0;left:0;right:0;z-index:100;height:60px;display:flex;align-items:center;justify-content:space-between;padding:0 clamp(18px,4vw,40px);background:rgba(14,14,14,.86);backdrop-filter:saturate(180%) blur(16px);-webkit-backdrop-filter:saturate(180%) blur(16px);border-bottom:1px solid var(--bd)}
+.nav-logo{font-family:var(--ff-serif);font-size:1.05rem;font-weight:500;letter-spacing:-.01em;color:var(--cream)}
+.nav-logo em{font-style:italic;color:var(--gold)}
+.nav-r{display:flex;align-items:center;gap:8px}
+.nav-back{padding:7px 16px;border-radius:100px;background:rgba(196,162,101,.1);border:1px solid rgba(196,162,101,.3);color:var(--gold);font-size:.65rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;transition:all .25s}
+.nav-back:hover{background:rgba(196,162,101,.2);border-color:var(--gold)}
+.lang-toggle{display:inline-flex;border:1px solid var(--bd);border-radius:100px;overflow:hidden}
+.lang-btn{padding:5px 12px;font-size:.6rem;font-weight:700;letter-spacing:.08em;cursor:pointer;background:transparent;border:none;color:var(--muted);font-family:inherit}
+.lang-btn.active{background:var(--teal);color:#fff}
+
+/* ARTICLE CONTAINER */
+.article-wrap{max-width:760px;margin:0 auto;padding:clamp(40px,8vh,80px) clamp(20px,5vw,40px) clamp(60px,10vh,100px)}
+
+/* HEADER */
+.a-meta-top{display:flex;align-items:center;gap:12px;margin-bottom:18px;flex-wrap:wrap}
+.a-cat{display:inline-flex;align-items:center;gap:6px;font-size:.62rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--teal2);padding:4px 12px;border:1px solid var(--bd2);border-radius:100px;background:rgba(15,163,177,.06)}
+.a-date{font-size:.7rem;font-weight:500;color:var(--muted);letter-spacing:.02em}
+.a-sep{color:var(--muted);font-size:.7rem}
+.a-read{font-size:.7rem;font-weight:500;color:var(--muted);letter-spacing:.02em;display:flex;align-items:center;gap:5px}
+.a-read::before{content:"";width:4px;height:4px;border-radius:50%;background:var(--teal2)}
+
+.a-title{font-family:var(--ff-serif);font-size:clamp(2rem,4.8vw,3.4rem);font-weight:500;line-height:1.1;letter-spacing:-.02em;color:var(--cream);margin-bottom:22px}
+.a-title em{font-style:italic;color:var(--teal2);font-weight:400}
+
+.a-excerpt{font-family:var(--ff-serif);font-size:clamp(1.1rem,1.8vw,1.3rem);font-style:italic;font-weight:400;line-height:1.5;color:var(--mid);margin-bottom:36px;max-width:640px}
+
+.a-author{display:flex;align-items:center;gap:14px;padding:18px 0;border-top:1px solid var(--bd);border-bottom:1px solid var(--bd);margin-bottom:44px}
+.a-author-avatar{width:48px;height:48px;border-radius:50%;background:linear-gradient(135deg,var(--teal),var(--gold));display:flex;align-items:center;justify-content:center;font-family:var(--ff-serif);font-size:1.1rem;font-weight:600;color:#fff;flex-shrink:0}
+.a-author-info{flex:1}
+.a-author-name{font-size:.88rem;font-weight:600;color:var(--cream);letter-spacing:-.01em}
+.a-author-role{font-size:.72rem;font-weight:400;color:var(--muted);margin-top:2px}
+
+/* HERO IMAGE (optional) */
+.a-hero{width:100%;aspect-ratio:16/9;border-radius:14px;overflow:hidden;margin-bottom:44px;border:1px solid var(--bd);background:#0E0E0E;position:relative}
+.a-hero img{width:100%;height:100%;object-fit:cover;display:block}
+.a-hero-placeholder{display:flex;align-items:center;justify-content:center;height:100%;font-family:var(--ff-serif);font-size:4.5rem;font-style:italic;color:rgba(196,162,101,.12);letter-spacing:-.05em}
+
+/* TABLE OF CONTENTS */
+.a-toc{padding:22px 26px;background:var(--dark2);border:1px solid var(--bd);border-radius:12px;margin-bottom:44px}
+.a-toc-title{font-size:.6rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--teal2);margin-bottom:12px}
+.a-toc-list{list-style:none;display:flex;flex-direction:column;gap:7px}
+.a-toc-list li a{font-size:.86rem;font-weight:400;color:var(--body);transition:color .2s;display:flex;align-items:baseline;gap:10px}
+.a-toc-list li a:hover{color:var(--teal2)}
+.a-toc-list li a::before{content:counter(toc,decimal-leading-zero);counter-increment:toc;font-size:.65rem;font-weight:700;color:var(--muted);letter-spacing:.04em;font-variant-numeric:tabular-nums}
+.a-toc-list{counter-reset:toc}
+
+/* BODY TYPOGRAPHY */
+.a-body{font-size:clamp(1rem,1.2vw,1.06rem);font-weight:400;line-height:1.78;color:var(--body)}
+.a-body > * + *{margin-top:1.25em}
+.a-body h2{font-family:var(--ff-serif);font-size:clamp(1.55rem,2.8vw,2rem);font-weight:500;line-height:1.2;letter-spacing:-.01em;color:var(--cream);margin-top:2.6em;margin-bottom:.7em;scroll-margin-top:80px}
+.a-body h2::before{content:"";display:block;width:40px;height:2px;background:var(--teal2);margin-bottom:14px}
+.a-body h3{font-family:var(--ff-sans);font-size:clamp(1.1rem,1.6vw,1.2rem);font-weight:700;letter-spacing:-.01em;color:var(--cream);margin-top:2em;margin-bottom:.5em}
+.a-body p{font-size:inherit;color:var(--body)}
+.a-body p strong{color:var(--cream);font-weight:700}
+.a-body p em{color:var(--teal2);font-style:italic}
+.a-body ul,.a-body ol{padding-left:28px;color:var(--body)}
+.a-body li{margin-bottom:.55em;line-height:1.7}
+.a-body li::marker{color:var(--teal2)}
+.a-body blockquote{margin:2em 0;padding:20px 28px;border-left:3px solid var(--gold);background:rgba(196,162,101,.04);font-family:var(--ff-serif);font-size:clamp(1.15rem,1.7vw,1.35rem);font-style:italic;line-height:1.5;color:var(--mid);border-radius:0 10px 10px 0}
+.a-body blockquote p{color:inherit}
+.a-body a{color:var(--teal2);text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px;transition:color .2s}
+.a-body a:hover{color:var(--gold)}
+.a-body hr{border:none;border-top:1px solid var(--bd);margin:2.5em auto;width:80px}
+.a-body img{border-radius:10px;margin:1.5em 0;border:1px solid var(--bd)}
+.a-body code{font-family:'SF Mono',Consolas,monospace;font-size:.88em;padding:2px 6px;background:var(--dark2);border:1px solid var(--bd);border-radius:4px;color:var(--gold2)}
+
+/* Callout/Aside */
+.a-callout{padding:20px 24px;background:var(--dark2);border:1px solid var(--bd);border-left:3px solid var(--teal);border-radius:8px;margin:2em 0}
+.a-callout p{color:var(--mid);font-size:.95em;margin:0}
+.a-callout p + p{margin-top:.8em}
+
+/* SHARE */
+.a-share{display:flex;align-items:center;gap:14px;padding:28px 0;margin-top:60px;border-top:1px solid var(--bd);flex-wrap:wrap}
+.a-share-lbl{font-size:.7rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.a-share-btns{display:flex;gap:8px;flex-wrap:wrap}
+.a-share-btn{padding:8px 18px;border-radius:100px;border:1px solid var(--bd);font-size:.72rem;font-weight:600;color:var(--body);background:var(--dark2);cursor:pointer;transition:all .2s;font-family:inherit;display:inline-flex;align-items:center;gap:7px}
+.a-share-btn:hover{border-color:var(--teal2);color:var(--teal2);background:rgba(15,163,177,.06)}
+
+/* AUTHOR BIO FOOTER */
+.a-bio{display:flex;gap:20px;padding:32px;background:var(--dark2);border:1px solid var(--bd);border-radius:14px;margin:48px 0 28px;align-items:flex-start}
+.a-bio-avatar{width:72px;height:72px;border-radius:50%;background:linear-gradient(135deg,var(--teal),var(--gold));display:flex;align-items:center;justify-content:center;font-family:var(--ff-serif);font-size:1.6rem;font-weight:600;color:#fff;flex-shrink:0}
+.a-bio-body{flex:1}
+.a-bio-h{font-size:.66rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--teal2);margin-bottom:6px}
+.a-bio-name{font-family:var(--ff-serif);font-size:1.3rem;font-weight:500;color:var(--cream);margin-bottom:6px}
+.a-bio-desc{font-size:.88rem;line-height:1.6;color:var(--body);margin-bottom:12px}
+.a-bio-link{font-size:.72rem;font-weight:700;letter-spacing:.06em;color:var(--teal2);display:inline-flex;align-items:center;gap:6px;transition:gap .2s}
+.a-bio-link:hover{gap:10px}
+
+/* RELATED ARTICLES */
+.a-related{margin-top:48px}
+.a-related-h{font-size:.66rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--teal2);margin-bottom:18px}
+.a-related-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.a-related-card{padding:20px;background:var(--dark2);border:1px solid var(--bd);border-radius:12px;transition:all .25s;cursor:pointer;display:block}
+.a-related-card:hover{border-color:var(--bd2);transform:translateY(-2px)}
+.a-related-cat{font-size:.56rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--teal2);margin-bottom:8px}
+.a-related-title{font-family:var(--ff-serif);font-size:1.05rem;font-weight:500;line-height:1.3;color:var(--cream);margin-bottom:8px}
+.a-related-meta{font-size:.66rem;color:var(--muted);letter-spacing:.02em}
+
+/* CTA AT END */
+.a-cta{padding:36px;background:linear-gradient(135deg,rgba(15,163,177,.08),rgba(196,162,101,.04));border:1px solid var(--bd2);border-radius:14px;text-align:center;margin-top:48px}
+.a-cta-h{font-family:var(--ff-serif);font-size:clamp(1.4rem,2.4vw,1.8rem);font-weight:400;line-height:1.3;color:var(--cream);margin-bottom:18px}
+.a-cta-btn{display:inline-block;padding:13px 30px;border-radius:100px;background:var(--teal);color:#fff;font-size:.74rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;transition:background .25s,transform .2s}
+.a-cta-btn:hover{background:var(--teal2);transform:translateY(-2px)}
+
+/* FOOTER */
+.a-foot{padding:28px 20px;border-top:1px solid var(--bd);text-align:center;margin-top:60px}
+.a-foot-t{font-size:.7rem;font-weight:600;color:var(--muted);letter-spacing:.06em}
+.a-foot-t a{color:var(--teal2);transition:color .2s}
+.a-foot-t a:hover{color:var(--gold)}
+
+/* READING PROGRESS BAR */
+.a-progress{position:fixed;top:60px;left:0;right:0;height:2px;z-index:99;background:transparent}
+.a-progress-fill{height:100%;background:linear-gradient(90deg,var(--teal),var(--gold));width:0;transition:width .1s linear}
+
+/* MOBILE */
+@media(max-width:640px){
+  .nav{height:56px;padding:0 14px}
+  body{padding-top:56px}
+  .nav-logo{font-size:.95rem}
+  .nav-back{padding:6px 12px;font-size:.58rem}
+  .a-progress{top:56px}
+  .a-author{gap:12px;padding:16px 0;margin-bottom:32px}
+  .a-author-avatar{width:40px;height:40px;font-size:1rem}
+  .a-toc{padding:18px 20px;margin-bottom:32px}
+  .a-bio{flex-direction:column;gap:16px;padding:24px;text-align:left}
+  .a-bio-avatar{width:56px;height:56px;font-size:1.3rem}
+  .a-cta{padding:28px 22px}
+  .a-share{gap:10px;padding:22px 0}
+}
+</style>
+</head>
+<body>
+
+<!-- READING PROGRESS -->
+<div class="a-progress"><div class="a-progress-fill" id="progressFill"></div></div>
+
+<!-- NAV -->
+<nav class="nav">
+  <a href="../index.html" class="nav-logo">Rangga <em>Irawan</em></a>
+  <div class="nav-r">
+    <div class="lang-toggle">
+      <button class="lang-btn active" id="btnID" onclick="setLang('id')">ID</button>
+      <button class="lang-btn" id="btnEN" onclick="setLang('en')">EN</button>
+    </div>
+    <a href="index.html" class="nav-back">
+      <span class="lang-id inline">&larr; Artikel</span>
+      <span class="lang-en inline">&larr; Articles</span>
+    </a>
+  </div>
+</nav>
+
+<article class="article-wrap">
+
+  <!-- HEADER -->
+  <div class="a-meta-top">
+    <span class="a-cat lang-id" data-cat="hc-digital">HC Digital</span>
+    <span class="a-cat lang-en" data-cat="hc-digital">Digital HC</span>
+    <span class="a-sep">·</span>
+    <span class="a-date lang-id">23 April 2026</span>
+    <span class="a-date lang-en">April 23, 2026</span>
+    <span class="a-sep">·</span>
+    <span class="a-read lang-id">9 menit baca</span>
+    <span class="a-read lang-en">8 min read</span>
+  </div>
+
+  <h1 class="a-title">
+    <span class="lang-id">Mengapa HCMS Sering Gagal di Perusahaan Indonesia</span>
+    <span class="lang-en">Why HCMS Implementations Often Fail in Indonesian Companies</span>
+  </h1>
+
+  <p class="a-excerpt">
+    <span class="lang-id inline">Investasi puluhan miliar di sistem HR yang akhirnya hanya dipakai 30 persen. Akar masalahnya bukan teknologi, tapi cara kita salah menerjemahkan kebutuhan bisnis ke dalam arsitektur sistem.</span>
+    <span class="lang-en inline">Tens of billions invested in HR systems that end up only 30 percent utilized. The root cause is not technology, but how we mistranslate business needs into system architecture.</span>
+  </p>
+
+  <div class="a-author">
+    <div class="a-author-avatar">R</div>
+    <div class="a-author-info">
+      <div class="a-author-name">Rangga Irawan Prasetyo</div>
+      <div class="a-author-role">
+        <span class="lang-id inline">Digital HR Architect &middot; Founder Nusva Group</span>
+        <span class="lang-en inline">Digital HR Architect &middot; Founder of Nusva Group</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- HERO IMAGE -->
+  <div class="a-hero" id="articleHero">
+    <img src="../articles-assets/mengapa-hcms-sering-gagal/hero.jpg" alt="Mengapa HCMS Sering Gagal di Perusahaan Indonesia" onerror="this.style.display='none';this.parentElement.insertAdjacentHTML('beforeend','<div class=a-hero-placeholder>HC</div>')">
+  </div>
+
+  <!-- TABLE OF CONTENTS (auto-generated from H2 by JS) -->
+  <nav class="a-toc" id="toc" aria-label="Daftar Isi">
+    <div class="a-toc-title">
+      <span class="lang-id inline">Daftar Isi</span>
+      <span class="lang-en inline">Table of Contents</span>
+    </div>
+    <ol class="a-toc-list" id="tocList"></ol>
+  </nav>
+
+  <!-- BODY -->
+  <div class="a-body" id="articleBody">
+
+    <!-- ========== START BODY CONTENT ========== -->
+    <!-- INDONESIAN VERSION -->
+    <div class="lang-id">
+
+      <h2>Masalah Klasik: Sistem Canggih, Implementasi Kandas</h2>
+      <p>Saya sudah melihat puluhan implementasi HCMS di berbagai perusahaan Indonesia. Polanya hampir selalu sama: vendor menang tender, demo terlihat menjanjikan, implementasi dimulai dengan antusiasme, lalu dua tahun kemudian sistem hanya dipakai untuk payroll dan absensi.</p>
+      <p>Modul performance management? Tidak dipakai. Learning management? Tidak dipakai. Succession planning? Apalagi. Perusahaan sudah keluar 5-20 miliar rupiah untuk kemudian mendapat sistem yang fungsinya tidak jauh dari Excel plus fingerprint.</p>
+      <h2>Akar Masalah yang Jarang Dibahas</h2>
+      <p>Vendor menyalahkan perubahan kebutuhan. Klien menyalahkan vendor yang kurang support. HR internal menyalahkan leadership yang tidak commit. Semuanya benar, dan semuanya salah, karena itu bukan akar masalahnya.</p>
+      <p>Akar masalah sebenarnya adalah cara kita menerjemahkan kebutuhan bisnis ke dalam arsitektur sistem. Ada tiga kesalahan yang saya lihat berulang:</p>
+      <h2>Kesalahan Pertama: Mulai dari Modul, Bukan dari Keputusan</h2>
+      <p>Proses pemilihan HCMS di kebanyakan perusahaan dimulai dengan pertanyaan yang salah: <em>modul apa yang kita butuhkan?</em> Tim steering berkumpul, membuat daftar fitur, lalu memanggil vendor untuk demo. Setiap vendor membawa modul yang mengesankan, dan keputusan akhirnya jatuh ke vendor yang checklist-nya paling panjang.</p>
+            <p>Pertanyaan yang seharusnya diajukan adalah: <em>keputusan HC apa yang selama ini kita sering salah ambil atau terlambat ambil?</em> Dari daftar keputusan itu baru kita identifikasi data apa yang dibutuhkan, proses apa yang harus didukung, dan modul mana yang memang dipakai.</p>
+            <p>Perbedaannya besar. Pendekatan modul menghasilkan sistem yang lengkap tapi tidak dipakai. Pendekatan keputusan menghasilkan sistem yang mungkin lebih sederhana, tapi benar-benar jadi tulang punggung operasi HR.</p>
+      <h2>Kesalahan Kedua: Data Dictionary yang Lemah</h2>
+      <p>Sebelum implementasi, sangat jarang perusahaan meluangkan waktu untuk merapikan data dictionary mereka. Apa definisi "karyawan aktif"? Apa bedanya "posisi" dan "jabatan"? Bagaimana cara menghitung masa kerja untuk karyawan yang pernah keluar lalu masuk kembali?</p>
+            <p>Tanpa definisi yang jelas dan konsisten, HCMS canggih manapun akan menghasilkan laporan yang saling bertentangan. HR bilang headcount 8.500, finance bilang 8.420, operation bilang 8.700. Semua benar menurut definisi mereka masing-masing, dan semua salah karena tidak sinkron.</p>
+            <p>Data dictionary yang kuat adalah fondasi yang tidak kelihatan glamour, tapi ketika rapuh, seluruh bangunan di atasnya akan goyang. Investasi satu sampai dua bulan untuk merapikan data sebelum implementasi akan menghemat berbulan-bulan rework setelahnya.</p>
+      <h2>Kesalahan Ketiga: Tidak Ada Owner Internal</h2>
+      <p>HCMS bukan proyek IT. HCMS adalah proyek bisnis yang kebetulan punya komponen teknologi. Bedanya: proyek IT selesai ketika sistem go-live. Proyek bisnis baru mulai ketika sistem go-live.</p>
+            <p>Masalahnya, banyak perusahaan mendelegasikan implementasi ke tim IT atau konsultan eksternal tanpa membangun internal owner yang kuat. Setelah vendor pergi, tidak ada orang di dalam yang paham arsitektur, business rules, atau punya otoritas untuk mengubah konfigurasi saat kebutuhan bisnis bergeser.</p>
+            <p>Hasilnya, sistem membeku. Setiap kebutuhan baru harus dibuatkan tiket ke vendor, dengan biaya tambahan. Dalam dua tahun, sistem yang seharusnya menjadi kekuatan kompetitif malah jadi hambatan yang mahal untuk dipelihara.</p>
+      <h2>Cara Berpikir yang Berbeda</h2>
+      <p>Sebelum memilih vendor atau modul, mulailah dengan pertanyaan: Keputusan HC penting apa yang perusahaan ini sering salah ambil atau terlambat ambil?</p>
+      <p>Dari daftar keputusan itu, baru kita tarik mundur ke proses yang perlu didukung, data yang perlu tersedia, dan modul yang perlu diimplementasikan. Bukan sebaliknya.</p>
+      <h2>Penutup</h2>
+      <p>HCMS yang berhasil bukan yang paling banyak fiturnya. Itu yang paling jelas fungsinya dalam mendukung keputusan yang penting bagi bisnis.</p>
+
+    </div>
+
+    <!-- ENGLISH VERSION -->
+    <div class="lang-en">
+
+      <h2>The Classic Problem: Advanced Systems, Failed Implementations</h2>
+      <p>I have witnessed dozens of HCMS implementations across Indonesian companies. The pattern is almost always the same: vendor wins the tender, the demo looks promising, implementation starts with enthusiasm, then two years later the system is only used for payroll and attendance.</p>
+      <p>Performance management module? Not used. Learning management? Not used. Succession planning? Not a chance. The company has spent 5 to 20 billion rupiah only to end up with a system whose function is barely beyond Excel plus fingerprint.</p>
+      <h2>The Rarely Discussed Root Cause</h2>
+      <p>Vendors blame changing requirements. Clients blame vendors for insufficient support. Internal HR blames leadership for lacking commitment. All are right, and all are wrong, because none of that is the real root cause.</p>
+      <p>The real root cause is how we translate business needs into system architecture. There are three mistakes I see repeatedly:</p>
+      <h2>First Mistake: Starting from Modules, Not Decisions</h2>
+      <p>The HCMS selection process in most companies begins with the wrong question: <em>what modules do we need?</em> The steering committee gathers, builds a feature checklist, and calls vendors for demos. Each vendor brings impressive modules, and the final decision goes to whoever has the longest checklist.</p>
+            <p>The question that should be asked is: <em>what HC decisions have we consistently been getting wrong or making too late?</em> From that list of decisions, we identify what data is needed, what processes must be supported, and which modules actually get used.</p>
+            <p>The difference is significant. The module-first approach produces complete systems that no one uses. The decision-first approach produces systems that may be simpler but actually become the backbone of HR operations.</p>
+      <h2>Second Mistake: A Weak Data Dictionary</h2>
+      <p>Before implementation, companies rarely invest time to clean up their data dictionaries. What is the definition of "active employee"? What is the difference between "position" and "job title"? How do you calculate tenure for employees who left and rejoined?</p>
+            <p>Without clear and consistent definitions, even the most sophisticated HCMS will produce contradictory reports. HR reports headcount as 8,500, finance says 8,420, operations says 8,700. All are correct by their own definitions, and all are wrong because they are not aligned.</p>
+            <p>A strong data dictionary is an unglamorous foundation, but when it is shaky, everything built above it wobbles. Investing one to two months to clean data before implementation saves months of rework afterward.</p>
+      <h2>Third Mistake: No Internal Owner</h2>
+      <p>HCMS is not an IT project. HCMS is a business project that happens to have a technology component. The difference: IT projects end when the system goes live. Business projects only begin when the system goes live.</p>
+            <p>The problem is that many companies delegate implementation to IT teams or external consultants without building strong internal ownership. After the vendor leaves, no one inside understands the architecture, the business rules, or has the authority to change configurations when business needs shift.</p>
+            <p>The result: the system freezes. Every new requirement requires a ticket to the vendor, with additional fees. Within two years, what should have been a competitive strength becomes an expensive burden to maintain.</p>
+      <h2>A Different Way of Thinking</h2>
+      <p>Before selecting a vendor or module, start with this question: What important HC decisions does this company frequently get wrong or make too late?</p>
+      <p>From that list of decisions, work backward to the processes that need to be supported, the data that needs to be available, and the modules that need to be implemented. Not the other way around.</p>
+      <h2>Closing</h2>
+      <p>A successful HCMS is not the one with the most features. It is the one whose function is clearest in supporting decisions that matter to the business.</p>
+
+    </div>
+    <!-- ========== END BODY CONTENT ========== -->
+
+  </div>
+
+  <!-- SHARE -->
+  <div class="a-share">
+    <span class="a-share-lbl">
+      <span class="lang-id inline">Bagikan</span>
+      <span class="lang-en inline">Share</span>
+    </span>
+    <div class="a-share-btns">
+      <button class="a-share-btn" onclick="shareArticle('linkedin')">LinkedIn</button>
+      <button class="a-share-btn" onclick="shareArticle('whatsapp')">WhatsApp</button>
+      <button class="a-share-btn" onclick="shareArticle('twitter')">X / Twitter</button>
+      <button class="a-share-btn" onclick="shareArticle('copy')" id="copyBtn">
+        <span class="lang-id inline">Salin Tautan</span>
+        <span class="lang-en inline">Copy Link</span>
+      </button>
+    </div>
+  </div>
+
+  <!-- AUTHOR BIO -->
+  <div class="a-bio">
+    <div class="a-bio-avatar">R</div>
+    <div class="a-bio-body">
+      <div class="a-bio-h">
+        <span class="lang-id inline">Tentang Penulis</span>
+        <span class="lang-en inline">About the Author</span>
+      </div>
+      <div class="a-bio-name">Rangga Irawan Prasetyo</div>
+      <div class="a-bio-desc">
+        <span class="lang-id inline">Digital HR Architect dengan 15 tahun pengalaman dari dalam organisasi. Membangun sistem, menulis pemikiran, dan berbicara tentang bagaimana organisasi mengambil keputusan Human Capital dengan lebih jelas, lebih cepat, dan lebih manusiawi.</span>
+        <span class="lang-en inline">Digital HR Architect with 15 years of inside-organization experience. Builds systems, writes ideas, and speaks about how organizations can make Human Capital decisions that are clearer, faster, and more humane.</span>
+      </div>
+      <a href="../index.html#about" class="a-bio-link">
+        <span class="lang-id inline">Profil Lengkap</span>
+        <span class="lang-en inline">Full Profile</span>
+        <span>&rarr;</span>
+      </a>
+    </div>
+  </div>
+
+  <!-- RELATED ARTICLES (auto-populated by JS from manifest) -->
+  <div class="a-related" id="relatedSection" style="display:none">
+    <div class="a-related-h">
+      <span class="lang-id inline">Baca Juga</span>
+      <span class="lang-en inline">Read Also</span>
+    </div>
+    <div class="a-related-grid" id="relatedGrid"></div>
+  </div>
+
+  <!-- CTA -->
+  <div class="a-cta">
+    <div class="a-cta-h">
+      <span class="lang-id">Ingin mendiskusikan ini lebih lanjut?</span>
+      <span class="lang-en">Want to discuss this further?</span>
+    </div>
+    <a href="../index.html#contact" class="a-cta-btn">
+      <span class="lang-id inline">Hubungi Saya</span>
+      <span class="lang-en inline">Get in Touch</span>
+    </a>
+  </div>
+
+</article>
+
+<!-- FOOTER -->
+<footer class="a-foot">
+  <div class="a-foot-t">
+    &copy; <span id="year">2026</span> Rangga Irawan Prasetyo &middot;
+    <a href="../index.html">
+      <span class="lang-id inline">Kembali ke Website</span>
+      <span class="lang-en inline">Back to Website</span>
+    </a>
+  </div>
+</footer>
+
+<script>
+// CURRENT ARTICLE SLUG (update this in each article file) --------
+const CURRENT_SLUG = "mengapa-hcms-sering-gagal";
+// ----------------------------------------------------------------
+
+// LANGUAGE TOGGLE
+function setLang(lang){
+  document.documentElement.lang = lang;
+  document.getElementById('btnID').classList.toggle('active', lang === 'id');
+  document.getElementById('btnEN').classList.toggle('active', lang === 'en');
+  try { localStorage.setItem('lang', lang); } catch(e){}
+  buildTOC();
+}
+(function(){
+  try {
+    const saved = localStorage.getItem('lang');
+    if (saved === 'en' || saved === 'id') setLang(saved);
+  } catch(e){}
+})();
+
+// AUTO-BUILD TABLE OF CONTENTS
+function buildTOC(){
+  const body = document.getElementById('articleBody');
+  const tocList = document.getElementById('tocList');
+  if (!body || !tocList) return;
+  tocList.innerHTML = '';
+  const activeLang = document.documentElement.lang;
+  const langDiv = body.querySelector('.lang-' + activeLang);
+  if (!langDiv) return;
+  const h2s = langDiv.querySelectorAll('h2');
+  h2s.forEach((h2, i) => {
+    const id = 'sec-' + activeLang + '-' + i;
+    h2.id = id;
+    const li = document.createElement('li');
+    const a = document.createElement('a');
+    a.href = '#' + id;
+    a.textContent = h2.textContent;
+    li.appendChild(a);
+    tocList.appendChild(li);
+  });
+  if (h2s.length === 0) {
+    document.getElementById('toc').style.display = 'none';
+  } else {
+    document.getElementById('toc').style.display = '';
+  }
+}
+document.addEventListener('DOMContentLoaded', buildTOC);
+
+// READING PROGRESS
+window.addEventListener('scroll', function(){
+  const h = document.documentElement;
+  const scrolled = (h.scrollTop / (h.scrollHeight - h.clientHeight)) * 100;
+  document.getElementById('progressFill').style.width = Math.min(scrolled, 100) + '%';
+}, {passive:true});
+
+// SHARE FUNCTIONS
+function shareArticle(platform){
+  const url = window.location.href;
+  const title = document.title;
+  let shareUrl = '';
+  switch(platform){
+    case 'linkedin':
+      shareUrl = 'https://www.linkedin.com/sharing/share-offsite/?url=' + encodeURIComponent(url);
+      break;
+    case 'whatsapp':
+      shareUrl = 'https://wa.me/?text=' + encodeURIComponent(title + ' ' + url);
+      break;
+    case 'twitter':
+      shareUrl = 'https://twitter.com/intent/tweet?text=' + encodeURIComponent(title) + '&url=' + encodeURIComponent(url);
+      break;
+    case 'copy':
+      navigator.clipboard.writeText(url).then(() => {
+        const btn = document.getElementById('copyBtn');
+        const orig = btn.innerHTML;
+        btn.innerHTML = document.documentElement.lang === 'id' ? '✓ Tersalin' : '✓ Copied';
+        setTimeout(() => btn.innerHTML = orig, 1800);
+      }).catch(() => {
+        alert(document.documentElement.lang === 'id' ? 'Gagal menyalin' : 'Copy failed');
+      });
+      return;
+  }
+  if (shareUrl) window.open(shareUrl, '_blank', 'noopener');
+}
+
+// LOAD RELATED ARTICLES FROM MANIFEST
+fetch('articles-manifest.json', {cache:'no-cache'})
+  .then(r => {
+    if (!r.ok) throw new Error('HTTP ' + r.status + ' ' + r.statusText + ' on articles-manifest.json');
+    const ct = r.headers.get('content-type') || '';
+    if (!ct.includes('json') && !ct.includes('text/plain')) {
+      // Server returned HTML (404 page, redirect, or listing page)
+      return r.text().then(body => {
+        const preview = body.slice(0, 80).replace(/\s+/g,' ');
+        throw new Error('Expected JSON, got ' + ct + '. Preview: ' + preview);
+      });
+    }
+    return r.json();
+  })
+  .then(data => {
+    if (!data || !Array.isArray(data.articles)) {
+      throw new Error('Manifest loaded but invalid structure (missing articles array)');
+    }
+    const current = data.articles.find(a => a.slug === CURRENT_SLUG);
+    if (!current) {
+      console.warn('[related] current slug not in manifest:', CURRENT_SLUG);
+      return;
+    }
+    let related = data.articles.filter(a => a.category === current.category && a.slug !== CURRENT_SLUG);
+    if (related.length < 3) {
+      const others = data.articles.filter(a => a.category !== current.category && a.slug !== CURRENT_SLUG);
+      related = related.concat(others).slice(0, 3);
+    } else {
+      related = related.slice(0, 3);
+    }
+    if (related.length === 0) return;
+
+    const grid = document.getElementById('relatedGrid');
+    const section = document.getElementById('relatedSection');
+    const catsById = data.categories || {};
+
+    related.forEach(a => {
+      const card = document.createElement('a');
+      card.className = 'a-related-card';
+      card.href = a.slug + '.html';
+      const cat = catsById[a.category] || {id: a.category, en: a.category};
+      const activeLang = document.documentElement.lang;
+      const heroImg = a.cover_image || null;
+      const coverHtml = heroImg
+        ? `<div class="a-related-cover" style="background-image:url('${heroImg}');background-size:cover;background-position:center;background-color:#0E0E0E;aspect-ratio:16/9;border-radius:8px;margin-bottom:12px"></div>`
+        : '';
+      card.innerHTML = `
+        ${coverHtml}
+        <div class="a-related-cat">${activeLang === 'id' ? cat.id : cat.en}</div>
+        <div class="a-related-title">${activeLang === 'id' ? a.title_id : a.title_en}</div>
+        <div class="a-related-meta">${activeLang === 'id' ? a.readtime_id + ' menit baca' : a.readtime_en + ' min read'}</div>
+      `;
+      grid.appendChild(card);
+    });
+    section.style.display = '';
+  })
+  .catch(err => {
+    // Silent fallback: article stays readable even if manifest unreachable.
+    // Related articles section simply stays hidden.
+    console.warn('[related articles disabled]', err.message || err);
+  });
+
+// YEAR
+document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>

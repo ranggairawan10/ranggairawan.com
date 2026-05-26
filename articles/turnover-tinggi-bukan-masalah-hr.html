@@ -1,0 +1,563 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- TEMPLATE: copy this file, rename to [slug].html, update meta + content -->
+
+<!-- [META] Replace placeholders below -->
+<title>Turnover Tinggi Bukan Masalah HR, Itu Masalah Keputusan · Rangga Irawan Prasetyo</title>
+<meta name="description" content="Setiap kali angka turnover naik, HR yang dipanggil. Padahal akar masalahnya hampir selalu bukan di HR. Ia ada di bagaimana keputusan dibuat, bagaimana struktur didesain, dan bagaimana pemimpin memperlakukan orang.">
+<meta name="author" content="Rangga Irawan Prasetyo">
+<meta property="og:title" content="Turnover Tinggi Bukan Masalah HR, Itu Masalah Keputusan">
+<meta property="og:description" content="Setiap kali angka turnover naik, HR yang dipanggil. Padahal akar masalahnya hampir selalu bukan di HR. Ia ada di bagaimana keputusan dibuat, bagaimana struktur didesain, dan bagaimana pemimpin memperlakukan orang.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ranggairawan.com/articles/turnover-tinggi-bukan-masalah-hr.html">
+<meta property="og:image" content="https://ranggairawan.com/articles-assets/SLUG/hero.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Turnover Tinggi Bukan Masalah HR, Itu Masalah Keputusan">
+<meta name="twitter:description" content="Setiap kali angka turnover naik, HR yang dipanggil. Padahal akar masalahnya hampir selalu bukan di HR. Ia ada di bagaimana keputusan dibuat, bagaimana struktur didesain, dan bagaimana pemimpin memperlakukan orang.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800;900&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --dark:#0E0E0E;--dark2:#151516;--dark3:#1A1B1D;
+  --cream:#F2EBD9;
+  --teal:#0FA3B1;--teal2:#1ABDC9;
+  --gold:#C4A265;--gold2:#D4B87A;
+  --mid:rgba(242,235,217,.82);
+  --body:rgba(242,235,217,.78);
+  --muted:rgba(242,235,217,.68);
+  --bd:rgba(242,235,217,.08);
+  --bd2:rgba(15,163,177,.25);
+  --ff-serif:'Cormorant Garamond',Georgia,serif;
+  --ff-sans:'Plus Jakarta Sans',system-ui,sans-serif;
+  --ease:cubic-bezier(.22,1,.36,1);
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;overflow-x:hidden}
+body{font-family:var(--ff-sans);background:var(--dark);color:var(--cream);line-height:1.6;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;padding-top:60px}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+
+/* Hide/show by language */
+html[lang="id"] .lang-en,html[lang="en"] .lang-id{display:none}
+.inline{display:inline}
+
+/* NAV */
+.nav{position:fixed;top:0;left:0;right:0;z-index:100;height:60px;display:flex;align-items:center;justify-content:space-between;padding:0 clamp(18px,4vw,40px);background:rgba(14,14,14,.86);backdrop-filter:saturate(180%) blur(16px);-webkit-backdrop-filter:saturate(180%) blur(16px);border-bottom:1px solid var(--bd)}
+.nav-logo{font-family:var(--ff-serif);font-size:1.05rem;font-weight:500;letter-spacing:-.01em;color:var(--cream)}
+.nav-logo em{font-style:italic;color:var(--gold)}
+.nav-r{display:flex;align-items:center;gap:8px}
+.nav-back{padding:7px 16px;border-radius:100px;background:rgba(196,162,101,.1);border:1px solid rgba(196,162,101,.3);color:var(--gold);font-size:.65rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;transition:all .25s}
+.nav-back:hover{background:rgba(196,162,101,.2);border-color:var(--gold)}
+.lang-toggle{display:inline-flex;border:1px solid var(--bd);border-radius:100px;overflow:hidden}
+.lang-btn{padding:5px 12px;font-size:.6rem;font-weight:700;letter-spacing:.08em;cursor:pointer;background:transparent;border:none;color:var(--muted);font-family:inherit}
+.lang-btn.active{background:var(--teal);color:#fff}
+
+/* ARTICLE CONTAINER */
+.article-wrap{max-width:760px;margin:0 auto;padding:clamp(40px,8vh,80px) clamp(20px,5vw,40px) clamp(60px,10vh,100px)}
+
+/* HEADER */
+.a-meta-top{display:flex;align-items:center;gap:12px;margin-bottom:18px;flex-wrap:wrap}
+.a-cat{display:inline-flex;align-items:center;gap:6px;font-size:.62rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--teal2);padding:4px 12px;border:1px solid var(--bd2);border-radius:100px;background:rgba(15,163,177,.06)}
+.a-date{font-size:.7rem;font-weight:500;color:var(--muted);letter-spacing:.02em}
+.a-sep{color:var(--muted);font-size:.7rem}
+.a-read{font-size:.7rem;font-weight:500;color:var(--muted);letter-spacing:.02em;display:flex;align-items:center;gap:5px}
+.a-read::before{content:"";width:4px;height:4px;border-radius:50%;background:var(--teal2)}
+
+.a-title{font-family:var(--ff-serif);font-size:clamp(2rem,4.8vw,3.4rem);font-weight:500;line-height:1.1;letter-spacing:-.02em;color:var(--cream);margin-bottom:22px}
+.a-title em{font-style:italic;color:var(--teal2);font-weight:400}
+
+.a-excerpt{font-family:var(--ff-serif);font-size:clamp(1.1rem,1.8vw,1.3rem);font-style:italic;font-weight:400;line-height:1.5;color:var(--mid);margin-bottom:36px;max-width:640px}
+
+.a-author{display:flex;align-items:center;gap:14px;padding:18px 0;border-top:1px solid var(--bd);border-bottom:1px solid var(--bd);margin-bottom:44px}
+.a-author-avatar{width:48px;height:48px;border-radius:50%;background:linear-gradient(135deg,var(--teal),var(--gold));display:flex;align-items:center;justify-content:center;font-family:var(--ff-serif);font-size:1.1rem;font-weight:600;color:#fff;flex-shrink:0}
+.a-author-info{flex:1}
+.a-author-name{font-size:.88rem;font-weight:600;color:var(--cream);letter-spacing:-.01em}
+.a-author-role{font-size:.72rem;font-weight:400;color:var(--muted);margin-top:2px}
+
+/* HERO IMAGE (optional) */
+.a-hero{width:100%;aspect-ratio:16/9;border-radius:14px;overflow:hidden;margin-bottom:44px;border:1px solid var(--bd);background:#0E0E0E;position:relative}
+.a-hero img{width:100%;height:100%;object-fit:cover;display:block}
+.a-hero-placeholder{display:flex;align-items:center;justify-content:center;height:100%;font-family:var(--ff-serif);font-size:4.5rem;font-style:italic;color:rgba(196,162,101,.12);letter-spacing:-.05em}
+
+/* TABLE OF CONTENTS */
+.a-toc{padding:22px 26px;background:var(--dark2);border:1px solid var(--bd);border-radius:12px;margin-bottom:44px}
+.a-toc-title{font-size:.6rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--teal2);margin-bottom:12px}
+.a-toc-list{list-style:none;display:flex;flex-direction:column;gap:7px}
+.a-toc-list li a{font-size:.86rem;font-weight:400;color:var(--body);transition:color .2s;display:flex;align-items:baseline;gap:10px}
+.a-toc-list li a:hover{color:var(--teal2)}
+.a-toc-list li a::before{content:counter(toc,decimal-leading-zero);counter-increment:toc;font-size:.65rem;font-weight:700;color:var(--muted);letter-spacing:.04em;font-variant-numeric:tabular-nums}
+.a-toc-list{counter-reset:toc}
+
+/* BODY TYPOGRAPHY */
+.a-body{font-size:clamp(1rem,1.2vw,1.06rem);font-weight:400;line-height:1.78;color:var(--body)}
+.a-body > * + *{margin-top:1.25em}
+.a-body h2{font-family:var(--ff-serif);font-size:clamp(1.55rem,2.8vw,2rem);font-weight:500;line-height:1.2;letter-spacing:-.01em;color:var(--cream);margin-top:2.6em;margin-bottom:.7em;scroll-margin-top:80px}
+.a-body h2::before{content:"";display:block;width:40px;height:2px;background:var(--teal2);margin-bottom:14px}
+.a-body h3{font-family:var(--ff-sans);font-size:clamp(1.1rem,1.6vw,1.2rem);font-weight:700;letter-spacing:-.01em;color:var(--cream);margin-top:2em;margin-bottom:.5em}
+.a-body p{font-size:inherit;color:var(--body)}
+.a-body p strong{color:var(--cream);font-weight:700}
+.a-body p em{color:var(--teal2);font-style:italic}
+.a-body ul,.a-body ol{padding-left:28px;color:var(--body)}
+.a-body li{margin-bottom:.55em;line-height:1.7}
+.a-body li::marker{color:var(--teal2)}
+.a-body blockquote{margin:2em 0;padding:20px 28px;border-left:3px solid var(--gold);background:rgba(196,162,101,.04);font-family:var(--ff-serif);font-size:clamp(1.15rem,1.7vw,1.35rem);font-style:italic;line-height:1.5;color:var(--mid);border-radius:0 10px 10px 0}
+.a-body blockquote p{color:inherit}
+.a-body a{color:var(--teal2);text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px;transition:color .2s}
+.a-body a:hover{color:var(--gold)}
+.a-body hr{border:none;border-top:1px solid var(--bd);margin:2.5em auto;width:80px}
+.a-body img{border-radius:10px;margin:1.5em 0;border:1px solid var(--bd)}
+.a-body code{font-family:'SF Mono',Consolas,monospace;font-size:.88em;padding:2px 6px;background:var(--dark2);border:1px solid var(--bd);border-radius:4px;color:var(--gold2)}
+
+/* Callout/Aside */
+.a-callout{padding:20px 24px;background:var(--dark2);border:1px solid var(--bd);border-left:3px solid var(--teal);border-radius:8px;margin:2em 0}
+.a-callout p{color:var(--mid);font-size:.95em;margin:0}
+.a-callout p + p{margin-top:.8em}
+
+/* SHARE */
+.a-share{display:flex;align-items:center;gap:14px;padding:28px 0;margin-top:60px;border-top:1px solid var(--bd);flex-wrap:wrap}
+.a-share-lbl{font-size:.7rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.a-share-btns{display:flex;gap:8px;flex-wrap:wrap}
+.a-share-btn{padding:8px 18px;border-radius:100px;border:1px solid var(--bd);font-size:.72rem;font-weight:600;color:var(--body);background:var(--dark2);cursor:pointer;transition:all .2s;font-family:inherit;display:inline-flex;align-items:center;gap:7px}
+.a-share-btn:hover{border-color:var(--teal2);color:var(--teal2);background:rgba(15,163,177,.06)}
+
+/* AUTHOR BIO FOOTER */
+.a-bio{display:flex;gap:20px;padding:32px;background:var(--dark2);border:1px solid var(--bd);border-radius:14px;margin:48px 0 28px;align-items:flex-start}
+.a-bio-avatar{width:72px;height:72px;border-radius:50%;background:linear-gradient(135deg,var(--teal),var(--gold));display:flex;align-items:center;justify-content:center;font-family:var(--ff-serif);font-size:1.6rem;font-weight:600;color:#fff;flex-shrink:0}
+.a-bio-body{flex:1}
+.a-bio-h{font-size:.66rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--teal2);margin-bottom:6px}
+.a-bio-name{font-family:var(--ff-serif);font-size:1.3rem;font-weight:500;color:var(--cream);margin-bottom:6px}
+.a-bio-desc{font-size:.88rem;line-height:1.6;color:var(--body);margin-bottom:12px}
+.a-bio-link{font-size:.72rem;font-weight:700;letter-spacing:.06em;color:var(--teal2);display:inline-flex;align-items:center;gap:6px;transition:gap .2s}
+.a-bio-link:hover{gap:10px}
+
+/* RELATED ARTICLES */
+.a-related{margin-top:48px}
+.a-related-h{font-size:.66rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--teal2);margin-bottom:18px}
+.a-related-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.a-related-card{padding:20px;background:var(--dark2);border:1px solid var(--bd);border-radius:12px;transition:all .25s;cursor:pointer;display:block}
+.a-related-card:hover{border-color:var(--bd2);transform:translateY(-2px)}
+.a-related-cat{font-size:.56rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--teal2);margin-bottom:8px}
+.a-related-title{font-family:var(--ff-serif);font-size:1.05rem;font-weight:500;line-height:1.3;color:var(--cream);margin-bottom:8px}
+.a-related-meta{font-size:.66rem;color:var(--muted);letter-spacing:.02em}
+
+/* CTA AT END */
+.a-cta{padding:36px;background:linear-gradient(135deg,rgba(15,163,177,.08),rgba(196,162,101,.04));border:1px solid var(--bd2);border-radius:14px;text-align:center;margin-top:48px}
+.a-cta-h{font-family:var(--ff-serif);font-size:clamp(1.4rem,2.4vw,1.8rem);font-weight:400;line-height:1.3;color:var(--cream);margin-bottom:18px}
+.a-cta-btn{display:inline-block;padding:13px 30px;border-radius:100px;background:var(--teal);color:#fff;font-size:.74rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;transition:background .25s,transform .2s}
+.a-cta-btn:hover{background:var(--teal2);transform:translateY(-2px)}
+
+/* FOOTER */
+.a-foot{padding:28px 20px;border-top:1px solid var(--bd);text-align:center;margin-top:60px}
+.a-foot-t{font-size:.7rem;font-weight:600;color:var(--muted);letter-spacing:.06em}
+.a-foot-t a{color:var(--teal2);transition:color .2s}
+.a-foot-t a:hover{color:var(--gold)}
+
+/* READING PROGRESS BAR */
+.a-progress{position:fixed;top:60px;left:0;right:0;height:2px;z-index:99;background:transparent}
+.a-progress-fill{height:100%;background:linear-gradient(90deg,var(--teal),var(--gold));width:0;transition:width .1s linear}
+
+/* MOBILE */
+@media(max-width:640px){
+  .nav{height:56px;padding:0 14px}
+  body{padding-top:56px}
+  .nav-logo{font-size:.95rem}
+  .nav-back{padding:6px 12px;font-size:.58rem}
+  .a-progress{top:56px}
+  .a-author{gap:12px;padding:16px 0;margin-bottom:32px}
+  .a-author-avatar{width:40px;height:40px;font-size:1rem}
+  .a-toc{padding:18px 20px;margin-bottom:32px}
+  .a-bio{flex-direction:column;gap:16px;padding:24px;text-align:left}
+  .a-bio-avatar{width:56px;height:56px;font-size:1.3rem}
+  .a-cta{padding:28px 22px}
+  .a-share{gap:10px;padding:22px 0}
+}
+</style>
+</head>
+<body>
+
+<!-- READING PROGRESS -->
+<div class="a-progress"><div class="a-progress-fill" id="progressFill"></div></div>
+
+<!-- NAV -->
+<nav class="nav">
+  <a href="../index.html" class="nav-logo">Rangga <em>Irawan</em></a>
+  <div class="nav-r">
+    <div class="lang-toggle">
+      <button class="lang-btn active" id="btnID" onclick="setLang('id')">ID</button>
+      <button class="lang-btn" id="btnEN" onclick="setLang('en')">EN</button>
+    </div>
+    <a href="index.html" class="nav-back">
+      <span class="lang-id inline">&larr; Artikel</span>
+      <span class="lang-en inline">&larr; Articles</span>
+    </a>
+  </div>
+</nav>
+
+<article class="article-wrap">
+
+  <!-- HEADER -->
+  <div class="a-meta-top">
+    <span class="a-cat lang-id" data-cat="hc-digital">HC Digital</span>
+    <span class="a-cat lang-en" data-cat="hc-digital">Digital HC</span>
+    <span class="a-sep">·</span>
+    <span class="a-date lang-id">1 April 2026</span>
+    <span class="a-date lang-en">April 1, 2026</span>
+    <span class="a-sep">·</span>
+    <span class="a-read lang-id">8 menit baca</span>
+    <span class="a-read lang-en">7 min read</span>
+  </div>
+
+  <h1 class="a-title">
+    <span class="lang-id">Turnover Tinggi Bukan Masalah HR, Itu Masalah Keputusan</span>
+    <span class="lang-en">High Turnover Is Not an HR Problem, It Is a Decision Problem</span>
+  </h1>
+
+  <p class="a-excerpt">
+    <span class="lang-id inline">Setiap kali angka turnover naik, HR yang dipanggil. Padahal akar masalahnya hampir selalu bukan di HR. Ia ada di bagaimana keputusan dibuat, bagaimana struktur didesain, dan bagaimana pemimpin memperlakukan orang.</span>
+    <span class="lang-en inline">Every time turnover rises, HR gets called in. But the root cause is almost never in HR. It lives in how decisions are made, how structures are designed, and how leaders treat their people.</span>
+  </p>
+
+  <div class="a-author">
+    <div class="a-author-avatar">R</div>
+    <div class="a-author-info">
+      <div class="a-author-name">Rangga Irawan Prasetyo</div>
+      <div class="a-author-role">
+        <span class="lang-id inline">Digital HR Architect &middot; Founder Nusva Group</span>
+        <span class="lang-en inline">Digital HR Architect &middot; Founder of Nusva Group</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- HERO IMAGE -->
+  <div class="a-hero" id="articleHero">
+    <img src="../articles-assets/turnover-tinggi-bukan-masalah-hr/hero.jpg" alt="Turnover Tinggi Bukan Masalah HR, Itu Masalah Keputusan" onerror="this.style.display='none';this.parentElement.insertAdjacentHTML('beforeend','<div class=a-hero-placeholder>TO</div>')">
+  </div>
+
+  <!-- TABLE OF CONTENTS (auto-generated from H2 by JS) -->
+  <nav class="a-toc" id="toc" aria-label="Daftar Isi">
+    <div class="a-toc-title">
+      <span class="lang-id inline">Daftar Isi</span>
+      <span class="lang-en inline">Table of Contents</span>
+    </div>
+    <ol class="a-toc-list" id="tocList"></ol>
+  </nav>
+
+  <!-- BODY -->
+  <div class="a-body" id="articleBody">
+
+    <!-- ========== START BODY CONTENT ========== -->
+    <!-- INDONESIAN VERSION -->
+    <div class="lang-id">
+
+      <h2>Panggilan yang Selalu Datang ke HR</h2>
+      <p>Setiap kali angka turnover perusahaan naik, ada pola yang hampir selalu terjadi: HR yang dipanggil ke ruangan direksi, HR yang diminta menjelaskan, HR yang diminta membuat program retention.</p>
+      <p>Saya sudah melihat ini berkali-kali. Dan jawaban saya hampir selalu sama: masalahnya bukan di HR.</p>
+      <h2>Turnover Sebagai Gejala, Bukan Penyakit</h2>
+      <p>Turnover tinggi adalah gejala. Ia menunjukkan ada sesuatu yang lebih dalam yang tidak beres. Memperbaiki gejala tanpa memperbaiki akar penyakit hanya akan menunda masalahnya.</p>
+      <p>Akar penyakitnya biasanya tidak di HR. Ia ada di bagaimana keputusan dibuat di atas, bagaimana struktur organisasi didesain, dan bagaimana pemimpin memperlakukan orang di bawahnya.</p>
+      <h2>Tiga Akar Masalah yang Sering Terabaikan</h2>
+      <p>Kalau turnover naik dan HR yang dipanggil, yang sebenarnya tidak tertangkap adalah tiga akar masalah struktural yang jauh dari ranah HR. Tapi karena HR yang dapat beban pembuktian, diskusi berhenti di permukaan.</p>
+            <p>Tiga akar itu: keputusan bisnis yang salah, struktur organisasi yang tidak sehat, dan kepemimpinan yang lemah di level manajerial tertentu. Saya akan bahas masing-masing di bagian berikutnya, karena masing-masing punya pola sendiri dan butuh intervensi berbeda.</p>
+            <p>Yang penting dipahami dulu: program retention, engagement survey, exit interview, employer branding, semuanya tidak akan bekerja kalau tiga akar ini tidak disentuh. Dan tiga akar ini bukan ranah HR untuk memperbaiki sendiri. HR hanya bisa mendiagnosis dan melaporkan. Perbaikannya di tangan leadership bisnis.</p>
+      <h2>Keputusan yang Salah</h2>
+      <p>Keputusan bisnis tertentu langsung memicu turnover dalam waktu singkat, dan ini sering tidak disadari oleh yang membuat keputusannya.</p>
+            <p>Contoh paling umum: akuisisi yang tidak dibarengi integrasi yang hati-hati. Dua budaya yang digabung paksa dalam waktu cepat menghasilkan orang-orang terbaik di kedua sisi mengundurkan diri. Mereka yang paling punya opsi keluar lebih cepat, yang tertinggal adalah yang paling tidak punya pilihan.</p>
+            <p>Contoh lain: perubahan strategi mendadak yang tidak disertai komunikasi yang baik. "Kita akan fokus ke B2B sekarang" dikatakan di all-hands, lalu dieksekusi dalam tiga bulan tanpa reskill yang memadai. Karyawan yang expertise-nya di B2C merasa dibuang tanpa proses.</p>
+            <p>Dan contoh yang paling sering: restrukturisasi yang membuat beban pekerjaan naik 40 persen tanpa kenaikan kompensasi, lalu di-rationalisasi sebagai "ini kesempatan kamu tumbuh." Karyawan yang merasa pekerjaannya makin berat tapi imbalannya tidak sesuai akan mencari alternatif.</p>
+      <h2>Struktur yang Tidak Sehat</h2>
+      <p>Struktur organisasi sering kali diabaikan sebagai faktor turnover padahal dampaknya masif. Ada tiga pola struktur tidak sehat yang saya sering lihat:</p>
+            <p><strong>Pertama, struktur yang tidak jelas scope-nya.</strong> Ada tiga orang dengan jabatan mirip, tapi scope kerja mereka tumpang tindih. Yang terjadi: konflik politik internal, pekerjaan yang ganda, dan orang-orang yang frustrasi karena tidak tahu siapa yang decide apa. Orang yang punya integritas kuat akan pergi karena muak dengan politik.</p>
+            <p><strong>Kedua, struktur dengan span of control yang absurd.</strong> Satu manager memimpin 30-40 orang langsung. Secara matematika saja tidak mungkin memberi perhatian yang cukup. Karyawan merasa tidak dilihat, tidak dikembangkan, tidak punya akses ke leadership. Mereka pergi ke perusahaan di mana mereka merasa diperhatikan.</p>
+            <p><strong>Ketiga, struktur yang tidak memberi jalur pertumbuhan.</strong> Posisi senior terlalu sedikit, kebanyakan diisi tenant lama yang tidak bergeser. Orang muda yang ambisius melihat bahwa dalam 5 tahun ke depan tidak ada tempat untuk berkembang. Mereka pergi sebelum momentum karir mereka macet.</p>
+      <h2>Kepemimpinan yang Lemah</h2>
+      <p>Ada pepatah HR yang saya pegang: <em>"people do not leave companies, they leave managers"</em>. Turnover hampir selalu memiliki korelasi dengan kualitas atasan langsung.</p>
+            <p>Dari data yang sering saya lihat, 60-70 persen turnover bisa di-trace kembali ke kepemimpinan yang buruk di level manager. Bukan CEO yang salah. Bukan direksi yang gagal. Tapi mid-level manager yang tidak punya kemampuan dasar: memberi feedback, kasih pengembangan, memberikan meaning pada pekerjaan timnya, menyelesaikan konflik secara profesional.</p>
+            <p>Masalahnya, banyak perusahaan mempromosikan orang ke posisi manager hanya berdasarkan performa individual mereka, tanpa melatih skill kepemimpinan. Orang yang jago sebagai individual contributor belum tentu jadi manager yang baik. Tapi perusahaan terus melakukan ini karena tidak ada path karir alternatif.</p>
+            <p>Tanpa investasi serius dalam mengembangkan manager, semua program retention akan bocor dari bawah.</p>
+      <h2>Apa yang Sebenarnya Harus Dilakukan</h2>
+      <p>Kalau turnover tinggi memang bukan masalah HR, lalu apa yang harus dilakukan?</p>
+            <p><strong>Pertama, reframing percakapan.</strong> Saat HR dipanggil soal turnover, HR bukan harus defensive. HR harus membawa data: "Keputusan bisnis X, Y, Z punya korelasi dengan turnover. Struktur di department A butuh review. Manager di divisi B punya keluar rate 3x lipat rata-rata." Dengan data ini, diskusi naik dari "HR perbaiki programnya" jadi "kita perbaiki akarnya."</p>
+            <p><strong>Kedua, exit interview yang serius.</strong> Exit interview yang cuma formalitas tidak berguna. Yang berguna: exit interview yang di-run oleh pihak ketiga atau oleh senior leader, dengan pertanyaan spesifik tentang keputusan bisnis, struktur, dan kepemimpinan. Hasilnya dibagi ke leadership lintas departemen.</p>
+            <p><strong>Ketiga, manager development yang sistematis.</strong> Setiap orang yang akan dipromosikan ke posisi manager harus lulus program dasar people leadership. Bukan training 2 hari, tapi journey 3-6 bulan dengan mentoring dan project. Ini investasi yang mahal, tapi jauh lebih murah dari biaya turnover.</p>
+            <p><strong>Keempat, review struktur secara berkala.</strong> Struktur organisasi harus di-review setiap 1-2 tahun, bukan dibiarkan tumbuh organik lalu di-restructure besar-besaran setiap 5 tahun. Review kecil dan sering mencegah pembusukan struktural.</p>
+      <h2>Penutup</h2>
+      <p>Turnover adalah cermin. Ia menunjukkan kesehatan organisasi secara keseluruhan, bukan cuma kinerja HR. Kalau kita terus memperlakukan turnover sebagai masalah HR, kita terus mengobati gejala tanpa menyentuh penyakit.</p>
+            <p>Tanggung jawab HR adalah memberikan diagnosis yang jernih, dengan data yang kuat. Tanggung jawab leadership bisnis adalah mengambil keputusan yang memperbaiki akarnya. Keduanya harus bekerja bersama, bukan saling menyalahkan.</p>
+            <p>Dan kalau suatu saat angka turnover kamu turun drastis tanpa harus menjalankan program retention baru, itu tanda bahwa keputusan, struktur, dan kepemimpinan kamu sudah membaik. Itu indikator yang jauh lebih penting dari skor engagement survey tahunan.</p>
+
+    </div>
+
+    <!-- ENGLISH VERSION -->
+    <div class="lang-en">
+
+      <h2>The Call That Always Lands in HR's Lap</h2>
+      <p>Every time a company's turnover number rises, a pattern almost always unfolds: HR is called into the board room, HR is asked to explain, HR is asked to create retention programs.</p>
+      <p>I have seen this many times. And my answer is almost always the same: the problem is not in HR.</p>
+      <h2>Turnover as Symptom, Not Disease</h2>
+      <p>High turnover is a symptom. It signals something deeper is wrong. Fixing the symptom without fixing the root will only delay the problem.</p>
+      <p>The root cause is usually not in HR. It lives in how decisions are made at the top, how the organizational structure is designed, and how leaders treat the people below them.</p>
+      <h2>Three Root Causes That Often Get Ignored</h2>
+      <p>When turnover rises and HR gets called in, what actually goes uncaught is three structural root causes far removed from the HR domain. But because HR bears the burden of proof, the discussion stops at the surface.</p>
+            <p>Those three roots: wrong business decisions, unhealthy organizational structures, and weak leadership at specific managerial levels. I will discuss each in the next sections because each has its own pattern and requires different interventions.</p>
+            <p>What needs to be understood first: retention programs, engagement surveys, exit interviews, employer branding, none of these will work if these three roots remain untouched. And these three roots are not in HR's domain to fix alone. HR can only diagnose and report. The fix lies in the hands of business leadership.</p>
+      <h2>Wrong Decisions</h2>
+      <p>Certain business decisions directly trigger turnover in a short period, and this is often unnoticed by those making the decisions.</p>
+            <p>Most common example: acquisitions not paired with careful integration. Two cultures forcibly combined in a short time result in the best people on both sides resigning. Those with the most options leave first. Those left behind are those with the fewest options.</p>
+            <p>Another example: sudden strategy shifts not accompanied by good communication. "We will focus on B2B now" said at an all-hands, then executed in three months without adequate reskilling. Employees with B2C expertise feel thrown away without process.</p>
+            <p>And the most common example: restructuring that raises workload by 40 percent without compensation adjustment, then rationalized as "this is your chance to grow." Employees who feel work getting heavier without proportional reward will seek alternatives.</p>
+      <h2>Unhealthy Structures</h2>
+      <p>Organizational structure is often ignored as a turnover factor, though its impact is massive. There are three unhealthy structural patterns I often see:</p>
+            <p><strong>First, structures with unclear scope.</strong> Three people with similar titles but overlapping work scope. What happens: internal political conflict, duplicate work, and people frustrated because no one knows who decides what. People with strong integrity leave because they are fed up with politics.</p>
+            <p><strong>Second, structures with absurd span of control.</strong> One manager leading 30-40 direct reports. Mathematically impossible to give sufficient attention. Employees feel unseen, undeveloped, without access to leadership. They leave to companies where they feel noticed.</p>
+            <p><strong>Third, structures that offer no growth path.</strong> Senior positions too few, most filled by long-tenured incumbents who do not move. Ambitious young people see no room to develop in the next 5 years. They leave before their career momentum stalls.</p>
+      <h2>Weak Leadership</h2>
+      <p>There is an HR saying I hold close: <em>"people do not leave companies, they leave managers"</em>. Turnover almost always correlates with the quality of direct supervisors.</p>
+            <p>From the data I often see, 60-70 percent of turnover can be traced back to poor leadership at the manager level. Not the fault of the CEO. Not the failure of the board. But mid-level managers who lack basic capabilities: giving feedback, developing people, providing meaning to their team's work, resolving conflict professionally.</p>
+            <p>The problem is that many companies promote people to manager positions based only on individual performance, without training in leadership skills. People who excel as individual contributors do not necessarily make good managers. But companies keep doing this because there is no alternative career path.</p>
+            <p>Without serious investment in developing managers, all retention programs will leak from below.</p>
+      <h2>What Actually Needs to Happen</h2>
+      <p>If high turnover is indeed not an HR problem, then what should be done?</p>
+            <p><strong>First, reframe the conversation.</strong> When HR is called in about turnover, HR should not be defensive. HR should bring data: "Business decisions X, Y, Z correlate with turnover. The structure in department A needs review. Managers in division B have an exit rate 3x the average." With this data, the discussion rises from "HR fix your program" to "we fix the root."</p>
+            <p><strong>Second, serious exit interviews.</strong> Exit interviews that are just formalities are useless. What is useful: exit interviews run by third parties or senior leaders, with specific questions about business decisions, structures, and leadership. Results shared across leadership departments.</p>
+            <p><strong>Third, systematic manager development.</strong> Every person about to be promoted to a manager position must pass a foundational people leadership program. Not a 2-day training, but a 3-6 month journey with mentoring and projects. This is an expensive investment, but far cheaper than turnover costs.</p>
+            <p><strong>Fourth, periodic structure review.</strong> Organizational structure must be reviewed every 1-2 years, not left to grow organically then restructured massively every 5 years. Small and frequent reviews prevent structural decay.</p>
+      <h2>Closing</h2>
+      <p>Turnover is a mirror. It shows the overall health of the organization, not just HR's performance. If we keep treating turnover as an HR problem, we keep treating symptoms without touching the disease.</p>
+            <p>HR's responsibility is to provide clear diagnosis, with strong data. Business leadership's responsibility is to make decisions that fix the root. Both must work together, not blame each other.</p>
+            <p>And when one day your turnover numbers drop drastically without having to run a new retention program, that is a sign that your decisions, structures, and leadership have improved. That is an indicator far more important than annual engagement survey scores.</p>
+
+    </div>
+    <!-- ========== END BODY CONTENT ========== -->
+
+  </div>
+
+  <!-- SHARE -->
+  <div class="a-share">
+    <span class="a-share-lbl">
+      <span class="lang-id inline">Bagikan</span>
+      <span class="lang-en inline">Share</span>
+    </span>
+    <div class="a-share-btns">
+      <button class="a-share-btn" onclick="shareArticle('linkedin')">LinkedIn</button>
+      <button class="a-share-btn" onclick="shareArticle('whatsapp')">WhatsApp</button>
+      <button class="a-share-btn" onclick="shareArticle('twitter')">X / Twitter</button>
+      <button class="a-share-btn" onclick="shareArticle('copy')" id="copyBtn">
+        <span class="lang-id inline">Salin Tautan</span>
+        <span class="lang-en inline">Copy Link</span>
+      </button>
+    </div>
+  </div>
+
+  <!-- AUTHOR BIO -->
+  <div class="a-bio">
+    <div class="a-bio-avatar">R</div>
+    <div class="a-bio-body">
+      <div class="a-bio-h">
+        <span class="lang-id inline">Tentang Penulis</span>
+        <span class="lang-en inline">About the Author</span>
+      </div>
+      <div class="a-bio-name">Rangga Irawan Prasetyo</div>
+      <div class="a-bio-desc">
+        <span class="lang-id inline">Digital HR Architect dengan 15 tahun pengalaman dari dalam organisasi. Membangun sistem, menulis pemikiran, dan berbicara tentang bagaimana organisasi mengambil keputusan Human Capital dengan lebih jelas, lebih cepat, dan lebih manusiawi.</span>
+        <span class="lang-en inline">Digital HR Architect with 15 years of inside-organization experience. Builds systems, writes ideas, and speaks about how organizations can make Human Capital decisions that are clearer, faster, and more humane.</span>
+      </div>
+      <a href="../index.html#about" class="a-bio-link">
+        <span class="lang-id inline">Profil Lengkap</span>
+        <span class="lang-en inline">Full Profile</span>
+        <span>&rarr;</span>
+      </a>
+    </div>
+  </div>
+
+  <!-- RELATED ARTICLES (auto-populated by JS from manifest) -->
+  <div class="a-related" id="relatedSection" style="display:none">
+    <div class="a-related-h">
+      <span class="lang-id inline">Baca Juga</span>
+      <span class="lang-en inline">Read Also</span>
+    </div>
+    <div class="a-related-grid" id="relatedGrid"></div>
+  </div>
+
+  <!-- CTA -->
+  <div class="a-cta">
+    <div class="a-cta-h">
+      <span class="lang-id">Ingin mendiskusikan ini lebih lanjut?</span>
+      <span class="lang-en">Want to discuss this further?</span>
+    </div>
+    <a href="../index.html#contact" class="a-cta-btn">
+      <span class="lang-id inline">Hubungi Saya</span>
+      <span class="lang-en inline">Get in Touch</span>
+    </a>
+  </div>
+
+</article>
+
+<!-- FOOTER -->
+<footer class="a-foot">
+  <div class="a-foot-t">
+    &copy; <span id="year">2026</span> Rangga Irawan Prasetyo &middot;
+    <a href="../index.html">
+      <span class="lang-id inline">Kembali ke Website</span>
+      <span class="lang-en inline">Back to Website</span>
+    </a>
+  </div>
+</footer>
+
+<script>
+// CURRENT ARTICLE SLUG (update this in each article file) --------
+const CURRENT_SLUG = "turnover-tinggi-bukan-masalah-hr";
+// ----------------------------------------------------------------
+
+// LANGUAGE TOGGLE
+function setLang(lang){
+  document.documentElement.lang = lang;
+  document.getElementById('btnID').classList.toggle('active', lang === 'id');
+  document.getElementById('btnEN').classList.toggle('active', lang === 'en');
+  try { localStorage.setItem('lang', lang); } catch(e){}
+  buildTOC();
+}
+(function(){
+  try {
+    const saved = localStorage.getItem('lang');
+    if (saved === 'en' || saved === 'id') setLang(saved);
+  } catch(e){}
+})();
+
+// AUTO-BUILD TABLE OF CONTENTS
+function buildTOC(){
+  const body = document.getElementById('articleBody');
+  const tocList = document.getElementById('tocList');
+  if (!body || !tocList) return;
+  tocList.innerHTML = '';
+  const activeLang = document.documentElement.lang;
+  const langDiv = body.querySelector('.lang-' + activeLang);
+  if (!langDiv) return;
+  const h2s = langDiv.querySelectorAll('h2');
+  h2s.forEach((h2, i) => {
+    const id = 'sec-' + activeLang + '-' + i;
+    h2.id = id;
+    const li = document.createElement('li');
+    const a = document.createElement('a');
+    a.href = '#' + id;
+    a.textContent = h2.textContent;
+    li.appendChild(a);
+    tocList.appendChild(li);
+  });
+  if (h2s.length === 0) {
+    document.getElementById('toc').style.display = 'none';
+  } else {
+    document.getElementById('toc').style.display = '';
+  }
+}
+document.addEventListener('DOMContentLoaded', buildTOC);
+
+// READING PROGRESS
+window.addEventListener('scroll', function(){
+  const h = document.documentElement;
+  const scrolled = (h.scrollTop / (h.scrollHeight - h.clientHeight)) * 100;
+  document.getElementById('progressFill').style.width = Math.min(scrolled, 100) + '%';
+}, {passive:true});
+
+// SHARE FUNCTIONS
+function shareArticle(platform){
+  const url = window.location.href;
+  const title = document.title;
+  let shareUrl = '';
+  switch(platform){
+    case 'linkedin':
+      shareUrl = 'https://www.linkedin.com/sharing/share-offsite/?url=' + encodeURIComponent(url);
+      break;
+    case 'whatsapp':
+      shareUrl = 'https://wa.me/?text=' + encodeURIComponent(title + ' ' + url);
+      break;
+    case 'twitter':
+      shareUrl = 'https://twitter.com/intent/tweet?text=' + encodeURIComponent(title) + '&url=' + encodeURIComponent(url);
+      break;
+    case 'copy':
+      navigator.clipboard.writeText(url).then(() => {
+        const btn = document.getElementById('copyBtn');
+        const orig = btn.innerHTML;
+        btn.innerHTML = document.documentElement.lang === 'id' ? '✓ Tersalin' : '✓ Copied';
+        setTimeout(() => btn.innerHTML = orig, 1800);
+      }).catch(() => {
+        alert(document.documentElement.lang === 'id' ? 'Gagal menyalin' : 'Copy failed');
+      });
+      return;
+  }
+  if (shareUrl) window.open(shareUrl, '_blank', 'noopener');
+}
+
+// LOAD RELATED ARTICLES FROM MANIFEST
+fetch('articles-manifest.json', {cache:'no-cache'})
+  .then(r => {
+    if (!r.ok) throw new Error('HTTP ' + r.status + ' ' + r.statusText + ' on articles-manifest.json');
+    const ct = r.headers.get('content-type') || '';
+    if (!ct.includes('json') && !ct.includes('text/plain')) {
+      // Server returned HTML (404 page, redirect, or listing page)
+      return r.text().then(body => {
+        const preview = body.slice(0, 80).replace(/\s+/g,' ');
+        throw new Error('Expected JSON, got ' + ct + '. Preview: ' + preview);
+      });
+    }
+    return r.json();
+  })
+  .then(data => {
+    if (!data || !Array.isArray(data.articles)) {
+      throw new Error('Manifest loaded but invalid structure (missing articles array)');
+    }
+    const current = data.articles.find(a => a.slug === CURRENT_SLUG);
+    if (!current) {
+      console.warn('[related] current slug not in manifest:', CURRENT_SLUG);
+      return;
+    }
+    let related = data.articles.filter(a => a.category === current.category && a.slug !== CURRENT_SLUG);
+    if (related.length < 3) {
+      const others = data.articles.filter(a => a.category !== current.category && a.slug !== CURRENT_SLUG);
+      related = related.concat(others).slice(0, 3);
+    } else {
+      related = related.slice(0, 3);
+    }
+    if (related.length === 0) return;
+
+    const grid = document.getElementById('relatedGrid');
+    const section = document.getElementById('relatedSection');
+    const catsById = data.categories || {};
+
+    related.forEach(a => {
+      const card = document.createElement('a');
+      card.className = 'a-related-card';
+      card.href = a.slug + '.html';
+      const cat = catsById[a.category] || {id: a.category, en: a.category};
+      const activeLang = document.documentElement.lang;
+      const heroImg = a.cover_image || null;
+      const coverHtml = heroImg
+        ? `<div class="a-related-cover" style="background-image:url('${heroImg}');background-size:cover;background-position:center;background-color:#0E0E0E;aspect-ratio:16/9;border-radius:8px;margin-bottom:12px"></div>`
+        : '';
+      card.innerHTML = `
+        ${coverHtml}
+        <div class="a-related-cat">${activeLang === 'id' ? cat.id : cat.en}</div>
+        <div class="a-related-title">${activeLang === 'id' ? a.title_id : a.title_en}</div>
+        <div class="a-related-meta">${activeLang === 'id' ? a.readtime_id + ' menit baca' : a.readtime_en + ' min read'}</div>
+      `;
+      grid.appendChild(card);
+    });
+    section.style.display = '';
+  })
+  .catch(err => {
+    // Silent fallback: article stays readable even if manifest unreachable.
+    // Related articles section simply stays hidden.
+    console.warn('[related articles disabled]', err.message || err);
+  });
+
+// YEAR
+document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>

@@ -1,0 +1,545 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- TEMPLATE: copy this file, rename to [slug].html, update meta + content -->
+
+<!-- [META] Replace placeholders below -->
+<title>Mengukur yang Tidak Bisa Diukur: Framework Barakah dalam Bisnis · Rangga Irawan Prasetyo</title>
+<meta name="description" content="Angka menunjukkan banyak hal, tapi tidak semua hal. Ada dimensi keberkahan yang tidak muncul di neraca, tapi menentukan daya tahan dan kualitas organisasi dalam jangka panjang.">
+<meta name="author" content="Rangga Irawan Prasetyo">
+<meta property="og:title" content="Mengukur yang Tidak Bisa Diukur: Framework Barakah dalam Bisnis">
+<meta property="og:description" content="Angka menunjukkan banyak hal, tapi tidak semua hal. Ada dimensi keberkahan yang tidak muncul di neraca, tapi menentukan daya tahan dan kualitas organisasi dalam jangka panjang.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ranggairawan.com/articles/framework-barakah-dalam-bisnis.html">
+<meta property="og:image" content="https://ranggairawan.com/articles-assets/SLUG/hero.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Mengukur yang Tidak Bisa Diukur: Framework Barakah dalam Bisnis">
+<meta name="twitter:description" content="Angka menunjukkan banyak hal, tapi tidak semua hal. Ada dimensi keberkahan yang tidak muncul di neraca, tapi menentukan daya tahan dan kualitas organisasi dalam jangka panjang.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800;900&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --dark:#0E0E0E;--dark2:#151516;--dark3:#1A1B1D;
+  --cream:#F2EBD9;
+  --teal:#0FA3B1;--teal2:#1ABDC9;
+  --gold:#C4A265;--gold2:#D4B87A;
+  --mid:rgba(242,235,217,.82);
+  --body:rgba(242,235,217,.78);
+  --muted:rgba(242,235,217,.68);
+  --bd:rgba(242,235,217,.08);
+  --bd2:rgba(15,163,177,.25);
+  --ff-serif:'Cormorant Garamond',Georgia,serif;
+  --ff-sans:'Plus Jakarta Sans',system-ui,sans-serif;
+  --ease:cubic-bezier(.22,1,.36,1);
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;overflow-x:hidden}
+body{font-family:var(--ff-sans);background:var(--dark);color:var(--cream);line-height:1.6;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;padding-top:60px}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+
+/* Hide/show by language */
+html[lang="id"] .lang-en,html[lang="en"] .lang-id{display:none}
+.inline{display:inline}
+
+/* NAV */
+.nav{position:fixed;top:0;left:0;right:0;z-index:100;height:60px;display:flex;align-items:center;justify-content:space-between;padding:0 clamp(18px,4vw,40px);background:rgba(14,14,14,.86);backdrop-filter:saturate(180%) blur(16px);-webkit-backdrop-filter:saturate(180%) blur(16px);border-bottom:1px solid var(--bd)}
+.nav-logo{font-family:var(--ff-serif);font-size:1.05rem;font-weight:500;letter-spacing:-.01em;color:var(--cream)}
+.nav-logo em{font-style:italic;color:var(--gold)}
+.nav-r{display:flex;align-items:center;gap:8px}
+.nav-back{padding:7px 16px;border-radius:100px;background:rgba(196,162,101,.1);border:1px solid rgba(196,162,101,.3);color:var(--gold);font-size:.65rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;transition:all .25s}
+.nav-back:hover{background:rgba(196,162,101,.2);border-color:var(--gold)}
+.lang-toggle{display:inline-flex;border:1px solid var(--bd);border-radius:100px;overflow:hidden}
+.lang-btn{padding:5px 12px;font-size:.6rem;font-weight:700;letter-spacing:.08em;cursor:pointer;background:transparent;border:none;color:var(--muted);font-family:inherit}
+.lang-btn.active{background:var(--teal);color:#fff}
+
+/* ARTICLE CONTAINER */
+.article-wrap{max-width:760px;margin:0 auto;padding:clamp(40px,8vh,80px) clamp(20px,5vw,40px) clamp(60px,10vh,100px)}
+
+/* HEADER */
+.a-meta-top{display:flex;align-items:center;gap:12px;margin-bottom:18px;flex-wrap:wrap}
+.a-cat{display:inline-flex;align-items:center;gap:6px;font-size:.62rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--teal2);padding:4px 12px;border:1px solid var(--bd2);border-radius:100px;background:rgba(15,163,177,.06)}
+.a-date{font-size:.7rem;font-weight:500;color:var(--muted);letter-spacing:.02em}
+.a-sep{color:var(--muted);font-size:.7rem}
+.a-read{font-size:.7rem;font-weight:500;color:var(--muted);letter-spacing:.02em;display:flex;align-items:center;gap:5px}
+.a-read::before{content:"";width:4px;height:4px;border-radius:50%;background:var(--teal2)}
+
+.a-title{font-family:var(--ff-serif);font-size:clamp(2rem,4.8vw,3.4rem);font-weight:500;line-height:1.1;letter-spacing:-.02em;color:var(--cream);margin-bottom:22px}
+.a-title em{font-style:italic;color:var(--teal2);font-weight:400}
+
+.a-excerpt{font-family:var(--ff-serif);font-size:clamp(1.1rem,1.8vw,1.3rem);font-style:italic;font-weight:400;line-height:1.5;color:var(--mid);margin-bottom:36px;max-width:640px}
+
+.a-author{display:flex;align-items:center;gap:14px;padding:18px 0;border-top:1px solid var(--bd);border-bottom:1px solid var(--bd);margin-bottom:44px}
+.a-author-avatar{width:48px;height:48px;border-radius:50%;background:linear-gradient(135deg,var(--teal),var(--gold));display:flex;align-items:center;justify-content:center;font-family:var(--ff-serif);font-size:1.1rem;font-weight:600;color:#fff;flex-shrink:0}
+.a-author-info{flex:1}
+.a-author-name{font-size:.88rem;font-weight:600;color:var(--cream);letter-spacing:-.01em}
+.a-author-role{font-size:.72rem;font-weight:400;color:var(--muted);margin-top:2px}
+
+/* HERO IMAGE (optional) */
+.a-hero{width:100%;aspect-ratio:16/9;border-radius:14px;overflow:hidden;margin-bottom:44px;border:1px solid var(--bd);background:#0E0E0E;position:relative}
+.a-hero img{width:100%;height:100%;object-fit:cover;display:block}
+.a-hero-placeholder{display:flex;align-items:center;justify-content:center;height:100%;font-family:var(--ff-serif);font-size:4.5rem;font-style:italic;color:rgba(196,162,101,.12);letter-spacing:-.05em}
+
+/* TABLE OF CONTENTS */
+.a-toc{padding:22px 26px;background:var(--dark2);border:1px solid var(--bd);border-radius:12px;margin-bottom:44px}
+.a-toc-title{font-size:.6rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--teal2);margin-bottom:12px}
+.a-toc-list{list-style:none;display:flex;flex-direction:column;gap:7px}
+.a-toc-list li a{font-size:.86rem;font-weight:400;color:var(--body);transition:color .2s;display:flex;align-items:baseline;gap:10px}
+.a-toc-list li a:hover{color:var(--teal2)}
+.a-toc-list li a::before{content:counter(toc,decimal-leading-zero);counter-increment:toc;font-size:.65rem;font-weight:700;color:var(--muted);letter-spacing:.04em;font-variant-numeric:tabular-nums}
+.a-toc-list{counter-reset:toc}
+
+/* BODY TYPOGRAPHY */
+.a-body{font-size:clamp(1rem,1.2vw,1.06rem);font-weight:400;line-height:1.78;color:var(--body)}
+.a-body > * + *{margin-top:1.25em}
+.a-body h2{font-family:var(--ff-serif);font-size:clamp(1.55rem,2.8vw,2rem);font-weight:500;line-height:1.2;letter-spacing:-.01em;color:var(--cream);margin-top:2.6em;margin-bottom:.7em;scroll-margin-top:80px}
+.a-body h2::before{content:"";display:block;width:40px;height:2px;background:var(--teal2);margin-bottom:14px}
+.a-body h3{font-family:var(--ff-sans);font-size:clamp(1.1rem,1.6vw,1.2rem);font-weight:700;letter-spacing:-.01em;color:var(--cream);margin-top:2em;margin-bottom:.5em}
+.a-body p{font-size:inherit;color:var(--body)}
+.a-body p strong{color:var(--cream);font-weight:700}
+.a-body p em{color:var(--teal2);font-style:italic}
+.a-body ul,.a-body ol{padding-left:28px;color:var(--body)}
+.a-body li{margin-bottom:.55em;line-height:1.7}
+.a-body li::marker{color:var(--teal2)}
+.a-body blockquote{margin:2em 0;padding:20px 28px;border-left:3px solid var(--gold);background:rgba(196,162,101,.04);font-family:var(--ff-serif);font-size:clamp(1.15rem,1.7vw,1.35rem);font-style:italic;line-height:1.5;color:var(--mid);border-radius:0 10px 10px 0}
+.a-body blockquote p{color:inherit}
+.a-body a{color:var(--teal2);text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px;transition:color .2s}
+.a-body a:hover{color:var(--gold)}
+.a-body hr{border:none;border-top:1px solid var(--bd);margin:2.5em auto;width:80px}
+.a-body img{border-radius:10px;margin:1.5em 0;border:1px solid var(--bd)}
+.a-body code{font-family:'SF Mono',Consolas,monospace;font-size:.88em;padding:2px 6px;background:var(--dark2);border:1px solid var(--bd);border-radius:4px;color:var(--gold2)}
+
+/* Callout/Aside */
+.a-callout{padding:20px 24px;background:var(--dark2);border:1px solid var(--bd);border-left:3px solid var(--teal);border-radius:8px;margin:2em 0}
+.a-callout p{color:var(--mid);font-size:.95em;margin:0}
+.a-callout p + p{margin-top:.8em}
+
+/* SHARE */
+.a-share{display:flex;align-items:center;gap:14px;padding:28px 0;margin-top:60px;border-top:1px solid var(--bd);flex-wrap:wrap}
+.a-share-lbl{font-size:.7rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.a-share-btns{display:flex;gap:8px;flex-wrap:wrap}
+.a-share-btn{padding:8px 18px;border-radius:100px;border:1px solid var(--bd);font-size:.72rem;font-weight:600;color:var(--body);background:var(--dark2);cursor:pointer;transition:all .2s;font-family:inherit;display:inline-flex;align-items:center;gap:7px}
+.a-share-btn:hover{border-color:var(--teal2);color:var(--teal2);background:rgba(15,163,177,.06)}
+
+/* AUTHOR BIO FOOTER */
+.a-bio{display:flex;gap:20px;padding:32px;background:var(--dark2);border:1px solid var(--bd);border-radius:14px;margin:48px 0 28px;align-items:flex-start}
+.a-bio-avatar{width:72px;height:72px;border-radius:50%;background:linear-gradient(135deg,var(--teal),var(--gold));display:flex;align-items:center;justify-content:center;font-family:var(--ff-serif);font-size:1.6rem;font-weight:600;color:#fff;flex-shrink:0}
+.a-bio-body{flex:1}
+.a-bio-h{font-size:.66rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--teal2);margin-bottom:6px}
+.a-bio-name{font-family:var(--ff-serif);font-size:1.3rem;font-weight:500;color:var(--cream);margin-bottom:6px}
+.a-bio-desc{font-size:.88rem;line-height:1.6;color:var(--body);margin-bottom:12px}
+.a-bio-link{font-size:.72rem;font-weight:700;letter-spacing:.06em;color:var(--teal2);display:inline-flex;align-items:center;gap:6px;transition:gap .2s}
+.a-bio-link:hover{gap:10px}
+
+/* RELATED ARTICLES */
+.a-related{margin-top:48px}
+.a-related-h{font-size:.66rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--teal2);margin-bottom:18px}
+.a-related-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.a-related-card{padding:20px;background:var(--dark2);border:1px solid var(--bd);border-radius:12px;transition:all .25s;cursor:pointer;display:block}
+.a-related-card:hover{border-color:var(--bd2);transform:translateY(-2px)}
+.a-related-cat{font-size:.56rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--teal2);margin-bottom:8px}
+.a-related-title{font-family:var(--ff-serif);font-size:1.05rem;font-weight:500;line-height:1.3;color:var(--cream);margin-bottom:8px}
+.a-related-meta{font-size:.66rem;color:var(--muted);letter-spacing:.02em}
+
+/* CTA AT END */
+.a-cta{padding:36px;background:linear-gradient(135deg,rgba(15,163,177,.08),rgba(196,162,101,.04));border:1px solid var(--bd2);border-radius:14px;text-align:center;margin-top:48px}
+.a-cta-h{font-family:var(--ff-serif);font-size:clamp(1.4rem,2.4vw,1.8rem);font-weight:400;line-height:1.3;color:var(--cream);margin-bottom:18px}
+.a-cta-btn{display:inline-block;padding:13px 30px;border-radius:100px;background:var(--teal);color:#fff;font-size:.74rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;transition:background .25s,transform .2s}
+.a-cta-btn:hover{background:var(--teal2);transform:translateY(-2px)}
+
+/* FOOTER */
+.a-foot{padding:28px 20px;border-top:1px solid var(--bd);text-align:center;margin-top:60px}
+.a-foot-t{font-size:.7rem;font-weight:600;color:var(--muted);letter-spacing:.06em}
+.a-foot-t a{color:var(--teal2);transition:color .2s}
+.a-foot-t a:hover{color:var(--gold)}
+
+/* READING PROGRESS BAR */
+.a-progress{position:fixed;top:60px;left:0;right:0;height:2px;z-index:99;background:transparent}
+.a-progress-fill{height:100%;background:linear-gradient(90deg,var(--teal),var(--gold));width:0;transition:width .1s linear}
+
+/* MOBILE */
+@media(max-width:640px){
+  .nav{height:56px;padding:0 14px}
+  body{padding-top:56px}
+  .nav-logo{font-size:.95rem}
+  .nav-back{padding:6px 12px;font-size:.58rem}
+  .a-progress{top:56px}
+  .a-author{gap:12px;padding:16px 0;margin-bottom:32px}
+  .a-author-avatar{width:40px;height:40px;font-size:1rem}
+  .a-toc{padding:18px 20px;margin-bottom:32px}
+  .a-bio{flex-direction:column;gap:16px;padding:24px;text-align:left}
+  .a-bio-avatar{width:56px;height:56px;font-size:1.3rem}
+  .a-cta{padding:28px 22px}
+  .a-share{gap:10px;padding:22px 0}
+}
+</style>
+</head>
+<body>
+
+<!-- READING PROGRESS -->
+<div class="a-progress"><div class="a-progress-fill" id="progressFill"></div></div>
+
+<!-- NAV -->
+<nav class="nav">
+  <a href="../index.html" class="nav-logo">Rangga <em>Irawan</em></a>
+  <div class="nav-r">
+    <div class="lang-toggle">
+      <button class="lang-btn active" id="btnID" onclick="setLang('id')">ID</button>
+      <button class="lang-btn" id="btnEN" onclick="setLang('en')">EN</button>
+    </div>
+    <a href="index.html" class="nav-back">
+      <span class="lang-id inline">&larr; Artikel</span>
+      <span class="lang-en inline">&larr; Articles</span>
+    </a>
+  </div>
+</nav>
+
+<article class="article-wrap">
+
+  <!-- HEADER -->
+  <div class="a-meta-top">
+    <span class="a-cat lang-id" data-cat="leadership">Leadership</span>
+    <span class="a-cat lang-en" data-cat="leadership">Leadership</span>
+    <span class="a-sep">·</span>
+    <span class="a-date lang-id">5 April 2026</span>
+    <span class="a-date lang-en">April 5, 2026</span>
+    <span class="a-sep">·</span>
+    <span class="a-read lang-id">9 menit baca</span>
+    <span class="a-read lang-en">8 min read</span>
+  </div>
+
+  <h1 class="a-title">
+    <span class="lang-id">Mengukur yang Tidak Bisa Diukur: Framework Barakah dalam Bisnis</span>
+    <span class="lang-en">Measuring the Unmeasurable: A Barakah Framework in Business</span>
+  </h1>
+
+  <p class="a-excerpt">
+    <span class="lang-id inline">Angka menunjukkan banyak hal, tapi tidak semua hal. Ada dimensi keberkahan yang tidak muncul di neraca, tapi menentukan daya tahan dan kualitas organisasi dalam jangka panjang.</span>
+    <span class="lang-en inline">Numbers show many things, but not everything. There is a dimension of barakah that never appears on the balance sheet, but determines organizational resilience and quality in the long run.</span>
+  </p>
+
+  <div class="a-author">
+    <div class="a-author-avatar">R</div>
+    <div class="a-author-info">
+      <div class="a-author-name">Rangga Irawan Prasetyo</div>
+      <div class="a-author-role">
+        <span class="lang-id inline">Digital HR Architect &middot; Founder Nusva Group</span>
+        <span class="lang-en inline">Digital HR Architect &middot; Founder of Nusva Group</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- HERO IMAGE -->
+  <div class="a-hero" id="articleHero">
+    <img src="../articles-assets/framework-barakah-dalam-bisnis/hero.jpg" alt="Mengukur yang Tidak Bisa Diukur: Framework Barakah dalam Bisnis" onerror="this.style.display='none';this.parentElement.insertAdjacentHTML('beforeend','<div class=a-hero-placeholder>LD</div>')">
+  </div>
+
+  <!-- TABLE OF CONTENTS (auto-generated from H2 by JS) -->
+  <nav class="a-toc" id="toc" aria-label="Daftar Isi">
+    <div class="a-toc-title">
+      <span class="lang-id inline">Daftar Isi</span>
+      <span class="lang-en inline">Table of Contents</span>
+    </div>
+    <ol class="a-toc-list" id="tocList"></ol>
+  </nav>
+
+  <!-- BODY -->
+  <div class="a-body" id="articleBody">
+
+    <!-- ========== START BODY CONTENT ========== -->
+    <!-- INDONESIAN VERSION -->
+    <div class="lang-id">
+
+      <h2>Angka Tidak Menunjukkan Semuanya</h2>
+      <p>Setiap perusahaan mengukur pertumbuhan dengan angka. Revenue naik, margin membaik, market share bertambah. Angka-angka ini penting, tapi ada kebenaran lain yang tidak muncul di sana.</p>
+      <p>Ada perusahaan yang angkanya bagus tapi karyawannya habis. Ada yang margin-nya menggiurkan tapi supplier-nya tercekik. Ada yang valuasinya melambung tapi founder-nya kehilangan arah. Angka naik, tapi sesuatu yang lain hilang.</p>
+      <h2>Apa Itu Barakah</h2>
+      <p>Dalam cara pandang yang saya pegang, barakah bukan sekadar keberuntungan atau kemudahan. Barakah adalah dimensi di mana pertumbuhan terjadi bersama kualitas, bukan mengorbankannya.</p>
+      <p>Perusahaan yang barakah bertumbuh sambil karyawannya makin berdaya. Labanya membesar sambil hubungannya dengan supplier menguat. Valuasinya naik sambil integritasnya terjaga.</p>
+      <h2>Indikator yang Bisa Diamati</h2>
+      <p>Kalau barakah tidak muncul di laporan keuangan, bagaimana cara mengenalinya di sebuah organisasi? Dari pengamatan saya, ada beberapa indikator yang bisa diamati secara praktis.</p>
+            <p><strong>Kecepatan pengambilan keputusan yang berat.</strong> Perusahaan yang punya dimensi barakah biasanya bisa mengambil keputusan sulit, termasuk keputusan yang merugikan jangka pendek, relatif cepat. Tidak lama terjebak di ketakutan kehilangan. Ada kejernihan yang muncul dari prinsip yang pegang kuat.</p>
+            <p><strong>Kualitas hubungan dengan stakeholder kecil.</strong> Bagaimana perusahaan memperlakukan supplier kecil? Bagaimana perusahaan memperlakukan karyawan paling junior? Kalau perlakuannya konsisten dengan cara mereka memperlakukan stakeholder besar, ada sesuatu yang sehat di dalamnya.</p>
+            <p><strong>Ketahanan di masa sulit.</strong> Perusahaan yang hanya bertumbuh karena momentum pasar akan hancur saat momentum hilang. Perusahaan dengan dimensi barakah sering kali lebih tahan di periode sulit, karena fondasi hubungannya dengan karyawan dan mitra sudah kuat jauh sebelum krisis datang.</p>
+            <p><strong>Kepuasan orang yang tidak punya kepentingan pribadi.</strong> Tanya pada mantan karyawan, mantan mitra, atau pihak yang sudah tidak terikat dengan perusahaan. Jawaban mereka tentang perusahaan itu, tanpa insentif untuk manis atau pahit, adalah indikator yang sangat jujur.</p>
+      <h2>Bagaimana Ini Terhubung dengan Keputusan Bisnis</h2>
+      <p>Framework barakah ini tidak abstrak. Ia terhubung dengan keputusan bisnis konkret.</p>
+            <p>Saat memilih model bisnis, pertanyaannya bukan cuma "apa yang paling menguntungkan?" tapi juga "apakah cara ini menambah nilai bagi orang yang bersentuhan dengannya?" Pinjol misalnya, mungkin sangat menguntungkan dengan bunga tinggi, tapi secara sistemik ia mengeruk dari orang yang paling rentan.</p>
+            <p>Saat merancang struktur kompensasi, pertanyaannya bukan cuma "berapa minimal yang bisa saya bayar?" tapi juga "apakah ini cukup supaya karyawan tidak perlu memilih antara menafkahi keluarga atau meminjam dengan bunga tinggi?"</p>
+            <p>Saat mengambil keputusan restrukturisasi, pertanyaannya bukan cuma "bagaimana memotong biaya paling banyak?" tapi juga "bagaimana cara yang paling bermartabat, termasuk bagi orang-orang yang harus pergi?"</p>
+            <p>Pertanyaan tambahan ini tidak membuat keputusan jadi mustahil. Ia membuat keputusan jadi lebih bernilai dalam jangka panjang.</p>
+      <h2>Bukan Anti-Pertumbuhan</h2>
+      <p>Salah pengertian yang sering muncul: barakah dianggap sebagai konsep anti-pertumbuhan, anti-profit, atau pasrah saja pada rezeki yang ada. Ini bukan itu.</p>
+            <p>Barakah justru menuntut effort yang serius. Ikhtiar tetap jadi kewajiban. Perusahaan yang mencari barakah tetap harus kompetitif, tetap harus profitable, tetap harus tumbuh. Perbedaannya, cara mencapainya diperhatikan, bukan hanya hasilnya.</p>
+            <p>Analogi yang saya suka: dua orang petani bisa panen dengan jumlah yang sama. Tapi satu panen dari tanah yang ia rawat dengan hati-hati, rotasi tanaman, jaga kualitas tanahnya. Yang satu panen dengan membakar hutan, menguras tanah, dan meninggalkan lahan rusak. Panen tahun ini mungkin sama. Tapi dalam sepuluh tahun, hanya satu yang masih bisa panen.</p>
+            <p>Itu gambaran barakah dalam konteks pertumbuhan bisnis.</p>
+      <h2>Penutup</h2>
+      <p>Saya tidak menulis ini untuk mendebat framework bisnis modern. Saya menulis karena selama 15 tahun saya melihat terlalu banyak perusahaan yang angkanya bagus tapi substansinya rapuh. Dan saya melihat beberapa perusahaan yang tidak selalu paling mengilap di laporan keuangan, tapi orangnya hidup, mitra nya percaya, dan pertumbuhannya bertahan.</p>
+            <p>Barakah bukan konsep esoterik. Ia adalah kerangka berpikir tentang bagaimana kita mengukur kualitas pertumbuhan, bukan hanya kuantitasnya. Perusahaan yang memasukkan dimensi ini ke dalam pengambilan keputusannya, tanpa harus berteriak-teriak tentang value, biasanya menghasilkan sesuatu yang lebih bertahan lama.</p>
+
+    </div>
+
+    <!-- ENGLISH VERSION -->
+    <div class="lang-en">
+
+      <h2>Numbers Do Not Show Everything</h2>
+      <p>Every company measures growth with numbers. Revenue up, margins better, market share growing. These numbers matter, but there is another truth they do not capture.</p>
+      <p>There are companies whose numbers look great while their people are burned out. Companies with attractive margins while their suppliers are suffocating. Companies with soaring valuations while their founders have lost direction. The numbers rise, but something else is lost.</p>
+      <h2>What Is Barakah</h2>
+      <p>In the worldview I hold, barakah is not merely luck or ease. Barakah is the dimension where growth happens together with quality, not at its expense.</p>
+      <p>A company that has barakah grows while its people become more empowered. Profits expand while supplier relationships strengthen. Valuations rise while integrity is maintained.</p>
+      <h2>Observable Indicators</h2>
+      <p>If barakah does not appear in financial statements, how do we recognize it in an organization? From my observation, there are several indicators that can be practically observed.</p>
+            <p><strong>Speed of heavy decisions.</strong> Companies with a dimension of barakah can usually make difficult decisions, including short-term losing ones, relatively quickly. They do not get stuck long in the fear of losing. There is a clarity that emerges from principles they hold firmly.</p>
+            <p><strong>Quality of relationships with small stakeholders.</strong> How does the company treat small suppliers? How does it treat the most junior employees? If treatment is consistent with how they treat large stakeholders, there is something healthy inside.</p>
+            <p><strong>Resilience in difficult times.</strong> Companies that only grow from market momentum will collapse when the momentum dies. Companies with a barakah dimension are often more resilient in tough periods, because the foundation of their relationships with employees and partners was already strong long before the crisis came.</p>
+            <p><strong>Satisfaction of people with no personal interest.</strong> Ask former employees, former partners, or parties no longer tied to the company. Their answers about that company, without incentive to sweeten or sour, are a very honest indicator.</p>
+      <h2>How This Connects to Business Decisions</h2>
+      <p>This barakah framework is not abstract. It connects to concrete business decisions.</p>
+            <p>When choosing a business model, the question is not just "what is most profitable?" but also "does this way add value to people who come in contact with it?" Pinjol for example, may be very profitable with high interest rates, but systemically it extracts from the most vulnerable.</p>
+            <p>When designing a compensation structure, the question is not just "what is the minimum I can pay?" but also "is this enough that employees do not have to choose between supporting their family and borrowing at high interest?"</p>
+            <p>When making restructuring decisions, the question is not just "how do we cut the most costs?" but also "what is the most dignified way, including for those who have to leave?"</p>
+            <p>These additional questions do not make decisions impossible. They make decisions more valuable in the long run.</p>
+      <h2>Not Anti-Growth</h2>
+      <p>A misunderstanding that often arises: barakah is seen as an anti-growth, anti-profit concept, or passive acceptance of whatever provision comes. It is not.</p>
+            <p>Barakah in fact demands serious effort. Striving remains an obligation. Companies pursuing barakah must still be competitive, still profitable, still growing. The difference is that how it is achieved matters, not just the result.</p>
+            <p>An analogy I like: two farmers can harvest the same amount. But one harvests from soil they tended carefully, rotating crops, maintaining soil quality. The other harvests by burning forests, depleting land, leaving it damaged. This year's harvest may be the same. But in ten years, only one can still harvest.</p>
+            <p>That is a picture of barakah in the context of business growth.</p>
+      <h2>Closing</h2>
+      <p>I am not writing this to debate modern business frameworks. I am writing because for 15 years I have seen too many companies whose numbers look good but whose substance is fragile. And I have seen a few companies not always the shiniest in financial statements, but whose people are alive, whose partners trust them, and whose growth endures.</p>
+            <p>Barakah is not an esoteric concept. It is a framework for thinking about how we measure the quality of growth, not just its quantity. Companies that incorporate this dimension into their decision-making, without needing to shout about values, usually produce something that lasts longer.</p>
+
+    </div>
+    <!-- ========== END BODY CONTENT ========== -->
+
+  </div>
+
+  <!-- SHARE -->
+  <div class="a-share">
+    <span class="a-share-lbl">
+      <span class="lang-id inline">Bagikan</span>
+      <span class="lang-en inline">Share</span>
+    </span>
+    <div class="a-share-btns">
+      <button class="a-share-btn" onclick="shareArticle('linkedin')">LinkedIn</button>
+      <button class="a-share-btn" onclick="shareArticle('whatsapp')">WhatsApp</button>
+      <button class="a-share-btn" onclick="shareArticle('twitter')">X / Twitter</button>
+      <button class="a-share-btn" onclick="shareArticle('copy')" id="copyBtn">
+        <span class="lang-id inline">Salin Tautan</span>
+        <span class="lang-en inline">Copy Link</span>
+      </button>
+    </div>
+  </div>
+
+  <!-- AUTHOR BIO -->
+  <div class="a-bio">
+    <div class="a-bio-avatar">R</div>
+    <div class="a-bio-body">
+      <div class="a-bio-h">
+        <span class="lang-id inline">Tentang Penulis</span>
+        <span class="lang-en inline">About the Author</span>
+      </div>
+      <div class="a-bio-name">Rangga Irawan Prasetyo</div>
+      <div class="a-bio-desc">
+        <span class="lang-id inline">Digital HR Architect dengan 15 tahun pengalaman dari dalam organisasi. Membangun sistem, menulis pemikiran, dan berbicara tentang bagaimana organisasi mengambil keputusan Human Capital dengan lebih jelas, lebih cepat, dan lebih manusiawi.</span>
+        <span class="lang-en inline">Digital HR Architect with 15 years of inside-organization experience. Builds systems, writes ideas, and speaks about how organizations can make Human Capital decisions that are clearer, faster, and more humane.</span>
+      </div>
+      <a href="../index.html#about" class="a-bio-link">
+        <span class="lang-id inline">Profil Lengkap</span>
+        <span class="lang-en inline">Full Profile</span>
+        <span>&rarr;</span>
+      </a>
+    </div>
+  </div>
+
+  <!-- RELATED ARTICLES (auto-populated by JS from manifest) -->
+  <div class="a-related" id="relatedSection" style="display:none">
+    <div class="a-related-h">
+      <span class="lang-id inline">Baca Juga</span>
+      <span class="lang-en inline">Read Also</span>
+    </div>
+    <div class="a-related-grid" id="relatedGrid"></div>
+  </div>
+
+  <!-- CTA -->
+  <div class="a-cta">
+    <div class="a-cta-h">
+      <span class="lang-id">Ingin mendiskusikan ini lebih lanjut?</span>
+      <span class="lang-en">Want to discuss this further?</span>
+    </div>
+    <a href="../index.html#contact" class="a-cta-btn">
+      <span class="lang-id inline">Hubungi Saya</span>
+      <span class="lang-en inline">Get in Touch</span>
+    </a>
+  </div>
+
+</article>
+
+<!-- FOOTER -->
+<footer class="a-foot">
+  <div class="a-foot-t">
+    &copy; <span id="year">2026</span> Rangga Irawan Prasetyo &middot;
+    <a href="../index.html">
+      <span class="lang-id inline">Kembali ke Website</span>
+      <span class="lang-en inline">Back to Website</span>
+    </a>
+  </div>
+</footer>
+
+<script>
+// CURRENT ARTICLE SLUG (update this in each article file) --------
+const CURRENT_SLUG = "framework-barakah-dalam-bisnis";
+// ----------------------------------------------------------------
+
+// LANGUAGE TOGGLE
+function setLang(lang){
+  document.documentElement.lang = lang;
+  document.getElementById('btnID').classList.toggle('active', lang === 'id');
+  document.getElementById('btnEN').classList.toggle('active', lang === 'en');
+  try { localStorage.setItem('lang', lang); } catch(e){}
+  buildTOC();
+}
+(function(){
+  try {
+    const saved = localStorage.getItem('lang');
+    if (saved === 'en' || saved === 'id') setLang(saved);
+  } catch(e){}
+})();
+
+// AUTO-BUILD TABLE OF CONTENTS
+function buildTOC(){
+  const body = document.getElementById('articleBody');
+  const tocList = document.getElementById('tocList');
+  if (!body || !tocList) return;
+  tocList.innerHTML = '';
+  const activeLang = document.documentElement.lang;
+  const langDiv = body.querySelector('.lang-' + activeLang);
+  if (!langDiv) return;
+  const h2s = langDiv.querySelectorAll('h2');
+  h2s.forEach((h2, i) => {
+    const id = 'sec-' + activeLang + '-' + i;
+    h2.id = id;
+    const li = document.createElement('li');
+    const a = document.createElement('a');
+    a.href = '#' + id;
+    a.textContent = h2.textContent;
+    li.appendChild(a);
+    tocList.appendChild(li);
+  });
+  if (h2s.length === 0) {
+    document.getElementById('toc').style.display = 'none';
+  } else {
+    document.getElementById('toc').style.display = '';
+  }
+}
+document.addEventListener('DOMContentLoaded', buildTOC);
+
+// READING PROGRESS
+window.addEventListener('scroll', function(){
+  const h = document.documentElement;
+  const scrolled = (h.scrollTop / (h.scrollHeight - h.clientHeight)) * 100;
+  document.getElementById('progressFill').style.width = Math.min(scrolled, 100) + '%';
+}, {passive:true});
+
+// SHARE FUNCTIONS
+function shareArticle(platform){
+  const url = window.location.href;
+  const title = document.title;
+  let shareUrl = '';
+  switch(platform){
+    case 'linkedin':
+      shareUrl = 'https://www.linkedin.com/sharing/share-offsite/?url=' + encodeURIComponent(url);
+      break;
+    case 'whatsapp':
+      shareUrl = 'https://wa.me/?text=' + encodeURIComponent(title + ' ' + url);
+      break;
+    case 'twitter':
+      shareUrl = 'https://twitter.com/intent/tweet?text=' + encodeURIComponent(title) + '&url=' + encodeURIComponent(url);
+      break;
+    case 'copy':
+      navigator.clipboard.writeText(url).then(() => {
+        const btn = document.getElementById('copyBtn');
+        const orig = btn.innerHTML;
+        btn.innerHTML = document.documentElement.lang === 'id' ? '✓ Tersalin' : '✓ Copied';
+        setTimeout(() => btn.innerHTML = orig, 1800);
+      }).catch(() => {
+        alert(document.documentElement.lang === 'id' ? 'Gagal menyalin' : 'Copy failed');
+      });
+      return;
+  }
+  if (shareUrl) window.open(shareUrl, '_blank', 'noopener');
+}
+
+// LOAD RELATED ARTICLES FROM MANIFEST
+fetch('articles-manifest.json', {cache:'no-cache'})
+  .then(r => {
+    if (!r.ok) throw new Error('HTTP ' + r.status + ' ' + r.statusText + ' on articles-manifest.json');
+    const ct = r.headers.get('content-type') || '';
+    if (!ct.includes('json') && !ct.includes('text/plain')) {
+      // Server returned HTML (404 page, redirect, or listing page)
+      return r.text().then(body => {
+        const preview = body.slice(0, 80).replace(/\s+/g,' ');
+        throw new Error('Expected JSON, got ' + ct + '. Preview: ' + preview);
+      });
+    }
+    return r.json();
+  })
+  .then(data => {
+    if (!data || !Array.isArray(data.articles)) {
+      throw new Error('Manifest loaded but invalid structure (missing articles array)');
+    }
+    const current = data.articles.find(a => a.slug === CURRENT_SLUG);
+    if (!current) {
+      console.warn('[related] current slug not in manifest:', CURRENT_SLUG);
+      return;
+    }
+    let related = data.articles.filter(a => a.category === current.category && a.slug !== CURRENT_SLUG);
+    if (related.length < 3) {
+      const others = data.articles.filter(a => a.category !== current.category && a.slug !== CURRENT_SLUG);
+      related = related.concat(others).slice(0, 3);
+    } else {
+      related = related.slice(0, 3);
+    }
+    if (related.length === 0) return;
+
+    const grid = document.getElementById('relatedGrid');
+    const section = document.getElementById('relatedSection');
+    const catsById = data.categories || {};
+
+    related.forEach(a => {
+      const card = document.createElement('a');
+      card.className = 'a-related-card';
+      card.href = a.slug + '.html';
+      const cat = catsById[a.category] || {id: a.category, en: a.category};
+      const activeLang = document.documentElement.lang;
+      const heroImg = a.cover_image || null;
+      const coverHtml = heroImg
+        ? `<div class="a-related-cover" style="background-image:url('${heroImg}');background-size:cover;background-position:center;background-color:#0E0E0E;aspect-ratio:16/9;border-radius:8px;margin-bottom:12px"></div>`
+        : '';
+      card.innerHTML = `
+        ${coverHtml}
+        <div class="a-related-cat">${activeLang === 'id' ? cat.id : cat.en}</div>
+        <div class="a-related-title">${activeLang === 'id' ? a.title_id : a.title_en}</div>
+        <div class="a-related-meta">${activeLang === 'id' ? a.readtime_id + ' menit baca' : a.readtime_en + ' min read'}</div>
+      `;
+      grid.appendChild(card);
+    });
+    section.style.display = '';
+  })
+  .catch(err => {
+    // Silent fallback: article stays readable even if manifest unreachable.
+    // Related articles section simply stays hidden.
+    console.warn('[related articles disabled]', err.message || err);
+  });
+
+// YEAR
+document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>

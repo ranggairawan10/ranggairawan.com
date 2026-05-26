@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Human Resource Management System · Rangga Irawan Prasetyo | SBM ITB 2026</title>
+<meta name="description" content="Materi lengkap tentang cara membangun sistem HR dari nol: arsitektur data, proses inti, governance, hingga integrasi modul untuk operasi skala enterprise.">
+<meta name="robots" content="noindex,nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800;900&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+:root{
+  --navy:#0A3D62;--teal:#0FA3B1;--cyan:#1ECAD3;--gold:#C4A265;
+  --dark:#08090A;--dark2:#111214;--dark3:#1A1C1F;
+  --gray:#F9FAFB;--white:#fff;
+  --tw:rgba(255,255,255,0.92);--tw2:rgba(255,255,255,0.55);--tw3:rgba(255,255,255,0.3);
+  --td:#1A1C1F;--td2:#5C6370;--td3:#9CA3AF;
+  --bw:rgba(255,255,255,0.08);--bd:rgba(0,0,0,0.06);
+  --bd2:rgba(15,163,177,0.3);
+}
+html{scroll-behavior:smooth;overflow-x:hidden}
+body{font-family:'Plus Jakarta Sans',system-ui,sans-serif;background:var(--dark);color:var(--tw);overflow-x:hidden;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;padding-top:52px}
+.serif{font-family:'Instrument Serif',Georgia,serif}
+img{display:block;max-width:100%}
+
+/* ===== NAV ===== */
+.nav{position:fixed;top:0;left:0;right:0;z-index:9999;height:52px;display:flex;align-items:center;justify-content:space-between;padding:0 clamp(16px,4vw,48px);backdrop-filter:saturate(180%) blur(20px);-webkit-backdrop-filter:saturate(180%) blur(20px);background:rgba(8,9,10,0.75);border-bottom:0.5px solid var(--bw)}
+.nav-logo{font-weight:900;font-size:1rem;letter-spacing:-.04em;color:var(--tw)}
+.nav-logo i{color:var(--teal);font-style:normal}
+.nav-r{display:flex;align-items:center;gap:5px;flex-wrap:wrap;justify-content:flex-end;row-gap:4px}
+.nav-a{font-size:.62rem;font-weight:600;padding:4px 10px;border-radius:100px;color:var(--tw2);text-decoration:none;transition:all .3s;letter-spacing:.01em;border:1px solid transparent;white-space:nowrap;cursor:pointer;background:transparent}
+.nav-a:hover{color:var(--tw);border-color:var(--bw)}
+.nav-a.active{color:var(--cyan);border-color:rgba(30,202,211,.25);background:rgba(30,202,211,.06)}
+.nav-back{padding:5px 14px;border-radius:100px;background:rgba(196,162,101,.12);border:1px solid rgba(196,162,101,.3);color:var(--gold);font-size:.62rem;font-weight:700;letter-spacing:.04em;text-decoration:none;transition:all .3s;white-space:nowrap}
+.nav-back:hover{background:rgba(196,162,101,.2);border-color:var(--gold)}
+
+/* LANG TOGGLE */
+.lang-toggle{display:flex;align-items:center;gap:0;border:1px solid var(--bw);border-radius:100px;overflow:hidden;margin-left:8px}
+.lang-btn{padding:4px 12px;font-size:.62rem;font-weight:700;letter-spacing:.06em;cursor:pointer;transition:all .25s;background:transparent;border:none;color:var(--tw3);font-family:inherit}
+.lang-btn.active{background:var(--teal);color:#fff}
+.lang-btn:hover:not(.active){color:var(--tw);background:var(--bw)}
+
+/* CONTENT LAYOUT */
+.mx{max-width:1180px;margin:0 auto;padding:0 clamp(20px,5vw,60px)}
+.sec{padding:clamp(60px,10vw,120px) 0}
+
+/* HERO */
+.hero{min-height:70vh;display:flex;align-items:center;position:relative;overflow:hidden;padding:80px 0}
+.hero::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse at 20% 30%,rgba(196,162,101,.08),transparent 60%),radial-gradient(ellipse at 80% 70%,rgba(15,163,177,.08),transparent 60%);pointer-events:none}
+.hero-ey{font-size:.72rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);margin-bottom:24px}
+.hero-h{font-family:'Instrument Serif',serif;font-size:clamp(2.4rem,5.5vw,4.2rem);line-height:1.05;font-weight:400;letter-spacing:-.02em;margin-bottom:28px;color:var(--tw)}
+.hero-h em{font-style:italic;color:var(--gold)}
+.hero-sub{font-size:clamp(1rem,1.4vw,1.15rem);font-weight:300;line-height:1.7;color:var(--tw2);max-width:640px;margin-bottom:36px}
+.hero-meta{display:flex;gap:24px;flex-wrap:wrap;font-size:.72rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--tw3)}
+.hero-meta span{display:flex;align-items:center;gap:8px}
+.hero-meta span::before{content:'';width:4px;height:4px;border-radius:50%;background:var(--teal);display:inline-block}
+
+/* SECTION HEADER */
+.sec-ey{font-size:.68rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--teal);margin-bottom:14px}
+.sec-h{font-family:'Instrument Serif',serif;font-size:clamp(1.8rem,3.5vw,2.8rem);line-height:1.1;font-weight:400;letter-spacing:-.02em;margin-bottom:24px;color:var(--tw)}
+.sec-sub{font-size:1rem;font-weight:300;line-height:1.7;color:var(--tw2);max-width:720px;margin-bottom:48px}
+
+/* CONTENT BLOCKS */
+.cblock{padding:32px;background:var(--dark2);border:1px solid var(--bw);border-radius:16px;margin-bottom:20px;transition:border-color .3s}
+.cblock:hover{border-color:var(--bd2)}
+.cblock h3{font-size:1.2rem;font-weight:700;margin-bottom:14px;color:var(--tw);letter-spacing:-.01em}
+.cblock p{font-size:.92rem;font-weight:300;line-height:1.7;color:var(--tw2);margin-bottom:12px}
+.cblock ul{list-style:none;padding:0;margin:12px 0}
+.cblock li{font-size:.92rem;line-height:1.7;color:var(--tw2);padding-left:20px;position:relative;margin-bottom:8px}
+.cblock li::before{content:'';position:absolute;left:0;top:11px;width:6px;height:6px;border-radius:50%;background:var(--teal)}
+
+/* RESOURCE CARDS (for download links) */
+.res-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:16px;margin-top:20px}
+.res-card{display:flex;align-items:center;gap:16px;padding:20px;background:var(--dark3);border:1px solid var(--bw);border-radius:12px;text-decoration:none;color:var(--tw);transition:all .25s}
+.res-card:hover{border-color:var(--bd2);background:rgba(15,163,177,.04);transform:translateY(-2px)}
+.res-icon{width:44px;height:44px;border-radius:10px;display:flex;align-items:center;justify-content:center;flex-shrink:0;font-size:.62rem;font-weight:800;letter-spacing:.04em}
+.res-icon.pdf{background:rgba(239,68,68,.15);color:#EF4444}
+.res-icon.xlsx{background:rgba(16,185,129,.15);color:#10B981}
+.res-icon.docx{background:rgba(59,130,246,.15);color:#3B82F6}
+.res-icon.img{background:rgba(196,162,101,.15);color:var(--gold)}
+.res-meta{flex:1;min-width:0}
+.res-title{font-size:.84rem;font-weight:600;color:var(--tw);margin-bottom:4px;letter-spacing:-.01em}
+.res-size{font-size:.7rem;font-weight:400;color:var(--tw3);letter-spacing:.02em}
+
+/* TWO COLUMN */
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:20px}
+@media (max-width:768px){.two-col{grid-template-columns:1fr}}
+
+/* PULL QUOTE */
+.pullq{font-family:'Instrument Serif',serif;font-size:clamp(1.4rem,2.6vw,2rem);font-style:italic;line-height:1.4;color:var(--tw);border-left:3px solid var(--gold);padding:8px 0 8px 24px;margin:40px 0;font-weight:400}
+
+/* FOOTER */
+.foot{padding:40px 0 28px;border-top:1px solid var(--bw);text-align:center}
+.foot-t{font-size:.72rem;font-weight:600;color:var(--tw3);letter-spacing:.08em;text-transform:uppercase;margin-bottom:6px}
+.foot-s{font-size:.72rem;font-weight:300;color:var(--tw3)}
+
+/* LANG VISIBILITY */
+.lang-id,.lang-en{display:none}
+html[lang="id"] .lang-id{display:block}
+html[lang="id"] .lang-id.inline{display:inline}
+html[lang="en"] .lang-en{display:block}
+html[lang="en"] .lang-en.inline{display:inline}
+
+/* MOBILE */
+@media (max-width:640px){
+  .nav{height:48px;padding:0 16px}
+  body{padding-top:48px}
+  .nav-a{font-size:.6rem;padding:3px 8px}
+  .nav-back{font-size:.58rem;padding:4px 10px}
+}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav class="nav">
+  <div class="nav-logo">Human <i>Resource</i> Management System</div>
+  <div class="nav-r">
+    <a href="#overview" class="nav-a"><span class="lang-id inline">Overview</span><span class="lang-en inline">Overview</span></a>
+    <a href="#modules" class="nav-a"><span class="lang-id inline">Modul</span><span class="lang-en inline">Modules</span></a>
+    <a href="#materials" class="nav-a"><span class="lang-id inline">Materi</span><span class="lang-en inline">Materials</span></a>
+    <div class="lang-toggle">
+      <button class="lang-btn active" id="btnID" onclick="setLang('id')">ID</button>
+      <button class="lang-btn" id="btnEN" onclick="setLang('en')">EN</button>
+    </div>
+    <a href="../index.html" class="nav-back" target="_top">
+      <span class="lang-id inline">&larr; Kembali ke Website</span>
+      <span class="lang-en inline">&larr; Back to Website</span>
+    </a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="mx">
+    <div class="hero-ey">
+      <span class="lang-id inline">Guest Lecture &bull; 90 Menit &bull; SBM ITB</span>
+      <span class="lang-en inline">Guest Lecture &bull; 90 Minutes &bull; SBM ITB</span>
+    </div>
+    <h1 class="hero-h">
+      <span class="lang-id">Human Resource <em>Management System</em></span>
+      <span class="lang-en">Human Resource <em>Management System</em></span>
+    </h1>
+    <p class="hero-sub">
+      <span class="lang-id inline">Cara membangun sistem HR dari nol: arsitektur data, proses inti, governance, hingga integrasi modul untuk operasi skala enterprise.</span>
+      <span class="lang-en inline">How to build an HR system from the ground up: data architecture, core processes, governance, and module integration for enterprise-scale operations.</span>
+    </p>
+    <div class="hero-meta">
+      <span>SBM ITB</span>
+      <span>29 April 2026</span>
+      <span>Rangga Irawan Prasetyo</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SECTION 1: OVERVIEW ============ -->
+<section class="sec" id="overview" style="background:var(--dark2)">
+  <div class="mx">
+    <div class="sec-ey">
+      <span class="lang-id inline">Bagian 1</span>
+      <span class="lang-en inline">Part 1</span>
+    </div>
+    <h2 class="sec-h">
+      <span class="lang-id">Mengapa <em>HRMS</em>?</span>
+      <span class="lang-en">Why <em>HRMS</em>?</span>
+    </h2>
+    <p class="sec-sub">
+      <span class="lang-id inline">[TODO: Tulis opening / kenapa topik ini penting. Set konteks masalah yang HRMS selesaikan.]</span>
+      <span class="lang-en inline">[TODO: Write opening / why this topic matters. Set the context of the problem HRMS solves.]</span>
+    </p>
+
+    <div class="cblock">
+      <h3>
+        <span class="lang-id inline">Masalah yang Diselesaikan</span>
+        <span class="lang-en inline">Problems It Solves</span>
+      </h3>
+      <ul>
+        <li>
+          <span class="lang-id inline">[Poin 1]</span>
+          <span class="lang-en inline">[Point 1]</span>
+        </li>
+        <li>
+          <span class="lang-id inline">[Poin 2]</span>
+          <span class="lang-en inline">[Point 2]</span>
+        </li>
+        <li>
+          <span class="lang-id inline">[Poin 3]</span>
+          <span class="lang-en inline">[Point 3]</span>
+        </li>
+      </ul>
+    </div>
+
+    <blockquote class="pullq">
+      <span class="lang-id inline">[Kutipan kunci untuk section ini.]</span>
+      <span class="lang-en inline">[Key quote for this section.]</span>
+    </blockquote>
+  </div>
+</section>
+
+<!-- ============ SECTION 2: MODULES ============ -->
+<section class="sec" id="modules">
+  <div class="mx">
+    <div class="sec-ey">
+      <span class="lang-id inline">Bagian 2</span>
+      <span class="lang-en inline">Part 2</span>
+    </div>
+    <h2 class="sec-h">
+      <span class="lang-id">Modul <em>Inti HRMS</em></span>
+      <span class="lang-en">Core <em>HRMS Modules</em></span>
+    </h2>
+    <p class="sec-sub">
+      <span class="lang-id inline">[TODO: Pengantar untuk modul-modul utama HRMS.]</span>
+      <span class="lang-en inline">[TODO: Introduction to the core HRMS modules.]</span>
+    </p>
+
+    <div class="two-col">
+      <div class="cblock">
+        <h3>1. <span class="lang-id inline">Employee Data Management</span><span class="lang-en inline">Employee Data Management</span></h3>
+        <p>
+          <span class="lang-id inline">[Deskripsi modul 1.]</span>
+          <span class="lang-en inline">[Module 1 description.]</span>
+        </p>
+      </div>
+
+      <div class="cblock">
+        <h3>2. <span class="lang-id inline">Recruitment &amp; Onboarding</span><span class="lang-en inline">Recruitment &amp; Onboarding</span></h3>
+        <p>
+          <span class="lang-id inline">[Deskripsi modul 2.]</span>
+          <span class="lang-en inline">[Module 2 description.]</span>
+        </p>
+      </div>
+
+      <div class="cblock">
+        <h3>3. <span class="lang-id inline">Payroll &amp; Benefit</span><span class="lang-en inline">Payroll &amp; Benefits</span></h3>
+        <p>
+          <span class="lang-id inline">[Deskripsi modul 3.]</span>
+          <span class="lang-en inline">[Module 3 description.]</span>
+        </p>
+      </div>
+
+      <div class="cblock">
+        <h3>4. <span class="lang-id inline">Performance Management</span><span class="lang-en inline">Performance Management</span></h3>
+        <p>
+          <span class="lang-id inline">[Deskripsi modul 4.]</span>
+          <span class="lang-en inline">[Module 4 description.]</span>
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SECTION 3: MATERIALS / DOWNLOADS ============ -->
+<section class="sec" id="materials" style="background:var(--dark2)">
+  <div class="mx">
+    <div class="sec-ey">
+      <span class="lang-id inline">Materi</span>
+      <span class="lang-en inline">Materials</span>
+    </div>
+    <h2 class="sec-h">
+      <span class="lang-id"><em>Download</em> Materi</span>
+      <span class="lang-en"><em>Download</em> Materials</span>
+    </h2>
+    <p class="sec-sub">
+      <span class="lang-id inline">Semua file pendamping lecture tersedia untuk diunduh bebas oleh peserta.</span>
+      <span class="lang-en inline">All companion files are available for free download by participants.</span>
+    </p>
+
+    <div class="res-grid">
+      <!-- PDF example -->
+      <a href="hrms-fundamentals-assets/pdf/modul-1-data-architecture.pdf" download target="_blank" class="res-card">
+        <div class="res-icon pdf">PDF</div>
+        <div class="res-meta">
+          <div class="res-title">
+            <span class="lang-id inline">Modul 1 &bull; Arsitektur Data HR</span>
+            <span class="lang-en inline">Module 1 &bull; HR Data Architecture</span>
+          </div>
+          <div class="res-size">PDF &bull; ~2 MB</div>
+        </div>
+      </a>
+
+      <!-- Excel example -->
+      <a href="hrms-fundamentals-assets/xlsx/hrms-roi-calculator.xlsx" download target="_blank" class="res-card">
+        <div class="res-icon xlsx">XLSX</div>
+        <div class="res-meta">
+          <div class="res-title">
+            <span class="lang-id inline">HRMS ROI Calculator</span>
+            <span class="lang-en inline">HRMS ROI Calculator</span>
+          </div>
+          <div class="res-size">Excel &bull; ~500 KB</div>
+        </div>
+      </a>
+
+      <!-- Additional resource slot -->
+      <a href="hrms-fundamentals-assets/pdf/blueprint.pdf" download target="_blank" class="res-card">
+        <div class="res-icon pdf">PDF</div>
+        <div class="res-meta">
+          <div class="res-title">
+            <span class="lang-id inline">Blueprint HRMS Enterprise</span>
+            <span class="lang-en inline">Enterprise HRMS Blueprint</span>
+          </div>
+          <div class="res-size">PDF &bull; ~3 MB</div>
+        </div>
+      </a>
+
+      <!-- Template slot -->
+      <a href="hrms-fundamentals-assets/xlsx/process-mapping.xlsx" download target="_blank" class="res-card">
+        <div class="res-icon xlsx">XLSX</div>
+        <div class="res-meta">
+          <div class="res-title">
+            <span class="lang-id inline">Template Process Mapping</span>
+            <span class="lang-en inline">Process Mapping Template</span>
+          </div>
+          <div class="res-size">Excel &bull; ~200 KB</div>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SECTION 4: CLOSING / Q&A ============ -->
+<section class="sec">
+  <div class="mx">
+    <div class="sec-ey">
+      <span class="lang-id inline">Penutup</span>
+      <span class="lang-en inline">Closing</span>
+    </div>
+    <h2 class="sec-h">
+      <span class="lang-id">Dari <em>Sistem</em> ke <em>Dampak</em></span>
+      <span class="lang-en">From <em>System</em> to <em>Impact</em></span>
+    </h2>
+    <p class="sec-sub">
+      <span class="lang-id inline">[TODO: Penutup. Ringkas inti lecture, ajak peserta bertanya atau lanjut diskusi.]</span>
+      <span class="lang-en inline">[TODO: Closing. Summarize the core lecture, invite questions or further discussion.]</span>
+    </p>
+
+    <blockquote class="pullq">
+      <span class="lang-id inline">&ldquo;HRMS yang baik bukan tentang berapa banyak fitur yang dipakai, tapi seberapa bermartabat data karyawan dikelola.&rdquo;</span>
+      <span class="lang-en inline">&ldquo;A good HRMS is not about how many features are used, but how respectfully employee data is managed.&rdquo;</span>
+    </blockquote>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="foot">
+  <div class="mx">
+    <div class="foot-t">
+      <span class="lang-id inline">Human Resource Management System Lecture &bull; Rangga Irawan Prasetyo</span>
+      <span class="lang-en inline">Human Resource Management System Lecture &bull; Rangga Irawan Prasetyo</span>
+    </div>
+    <div class="foot-s">
+      <span class="lang-id inline">SBM ITB &bull; 29 April 2026</span>
+      <span class="lang-en inline">SBM ITB &bull; April 29, 2026</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+// ===== LANGUAGE TOGGLE =====
+function setLang(lang){
+  document.documentElement.lang = lang;
+  document.getElementById('btnID').classList.toggle('active', lang === 'id');
+  document.getElementById('btnEN').classList.toggle('active', lang === 'en');
+  try { localStorage.setItem('hrmsLang', lang); } catch(e){}
+}
+
+// Restore saved preference
+(function(){
+  try {
+    const saved = localStorage.getItem('hrmsLang');
+    if (saved === 'en' || saved === 'id') setLang(saved);
+  } catch(e){}
+})();
+
+// Keyboard shortcut: I / E for language
+document.addEventListener('keydown', function(e){
+  if (e.target.tagName === 'INPUT' || e.target.tagName === 'TEXTAREA') return;
+  if (e.key === 'i' || e.key === 'I') setLang('id');
+  if (e.key === 'e' || e.key === 'E') setLang('en');
+});
+
+// ===== ACTIVE SECTION HIGHLIGHT =====
+(function(){
+  const sections = document.querySelectorAll('section[id]');
+  const navLinks = document.querySelectorAll('.nav-a[href^="#"]');
+  function onScroll(){
+    const y = window.scrollY + 120;
+    let active = '';
+    sections.forEach(s => { if (s.offsetTop <= y) active = s.id; });
+    navLinks.forEach(a => a.classList.toggle('active', a.getAttribute('href') === '#' + active));
+  }
+  window.addEventListener('scroll', onScroll, { passive:true });
+  onScroll();
+})();
+</script>
+
+</body>
+</html>

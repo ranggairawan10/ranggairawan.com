@@ -1,0 +1,122 @@
+{
+  "categories": {
+    "hc-digital": {
+      "id": "HC Digital",
+      "en": "Digital HC"
+    },
+    "organisasi": {
+      "id": "Organisasi",
+      "en": "Organization"
+    },
+    "koperasi": {
+      "id": "Koperasi & Wellbeing",
+      "en": "Cooperative & Wellbeing"
+    },
+    "future-of-work": {
+      "id": "Future of Work",
+      "en": "Future of Work"
+    },
+    "leadership": {
+      "id": "Leadership",
+      "en": "Leadership"
+    }
+  },
+  "articles": [
+    {
+      "slug": "mengapa-hcms-sering-gagal",
+      "title_id": "Mengapa HCMS Sering Gagal di Perusahaan Indonesia",
+      "title_en": "Why HCMS Implementations Often Fail in Indonesian Companies",
+      "excerpt_id": "Investasi puluhan miliar di sistem HR yang akhirnya hanya dipakai 30 persen. Akar masalahnya bukan teknologi, tapi cara kita salah menerjemahkan kebutuhan bisnis ke dalam arsitektur sistem.",
+      "excerpt_en": "Tens of billions invested in HR systems that end up only 30 percent utilized. The root cause is not technology, but how we mistranslate business needs into system architecture.",
+      "category": "hc-digital",
+      "date": "2026-04-23",
+      "readtime_id": 9,
+      "readtime_en": 8,
+      "featured": true,
+      "cover_gradient": "linear-gradient(160deg,#081220,#0A4050)",
+      "cover_text": "HC",
+      "hero_image": "../articles-assets/mengapa-hcms-sering-gagal/hero.jpg",
+      "cover_image": "../articles-assets/mengapa-hcms-sering-gagal/hero.jpg"
+    },
+    {
+      "slug": "skill-based-organization",
+      "title_id": "Skill-Based Organization: Dari Jabatan ke Kapabilitas",
+      "title_en": "Skill-Based Organization: From Titles to Capabilities",
+      "excerpt_id": "Struktur organisasi berbasis jabatan sudah tidak menjawab realitas bisnis modern. Saatnya bergeser ke arsitektur yang melihat orang sebagai kumpulan kapabilitas, bukan kotak di bagan organisasi.",
+      "excerpt_en": "Title-based organizational structures no longer match modern business realities. It is time to shift to an architecture that sees people as a set of capabilities, not boxes on a chart.",
+      "category": "organisasi",
+      "date": "2026-04-18",
+      "readtime_id": 10,
+      "readtime_en": 9,
+      "featured": true,
+      "cover_gradient": "linear-gradient(160deg,#1A1F2E,#3A2B5C)",
+      "cover_text": "OD",
+      "hero_image": "../articles-assets/skill-based-organization/hero.jpg",
+      "cover_image": "../articles-assets/skill-based-organization/hero.jpg"
+    },
+    {
+      "slug": "koperasi-syariah-infrastruktur-finansial",
+      "title_id": "Koperasi Syariah: Infrastruktur Finansial untuk Karyawan yang Terlupakan",
+      "title_en": "Sharia Cooperative: Forgotten Financial Infrastructure for Employees",
+      "excerpt_id": "Pinjol merajalela di kalangan karyawan bukan karena mereka tidak punya pilihan, tapi karena infrastruktur finansial yang seharusnya tersedia memang tidak dibangun. Koperasi syariah adalah jawaban yang jarang dibahas.",
+      "excerpt_en": "Online lenders proliferate among employees not because they lack options, but because the financial infrastructure that should exist was never built. Sharia cooperatives are the rarely discussed answer.",
+      "category": "koperasi",
+      "date": "2026-04-14",
+      "readtime_id": 8,
+      "readtime_en": 7,
+      "featured": true,
+      "cover_gradient": "linear-gradient(160deg,#0F2A1E,#1F5A3F)",
+      "cover_text": "KS",
+      "hero_image": "../articles-assets/koperasi-syariah-infrastruktur-finansial/hero.jpg",
+      "cover_image": "../articles-assets/koperasi-syariah-infrastruktur-finansial/hero.jpg"
+    },
+    {
+      "slug": "hr-dan-ai-automasi-atau-augmentasi",
+      "title_id": "HR dan AI: Automasi atau Augmentasi?",
+      "title_en": "HR and AI: Automation or Augmentation?",
+      "excerpt_id": "AI di HR sering dipahami sebagai cara memotong biaya dengan mengganti pekerjaan manusia. Tapi yang paling menghasilkan dampak justru pendekatan sebaliknya: augmentasi, bukan automasi.",
+      "excerpt_en": "AI in HR is often understood as a way to cut costs by replacing human work. But the approach that delivers the most impact is the opposite: augmentation, not automation.",
+      "category": "future-of-work",
+      "date": "2026-04-10",
+      "readtime_id": 7,
+      "readtime_en": 6,
+      "featured": false,
+      "cover_gradient": "linear-gradient(160deg,#12182A,#2A4480)",
+      "cover_text": "AI",
+      "hero_image": "../articles-assets/hr-dan-ai-automasi-atau-augmentasi/hero.jpg",
+      "cover_image": "../articles-assets/hr-dan-ai-automasi-atau-augmentasi/hero.jpg"
+    },
+    {
+      "slug": "framework-barakah-dalam-bisnis",
+      "title_id": "Mengukur yang Tidak Bisa Diukur: Framework Barakah dalam Bisnis",
+      "title_en": "Measuring the Unmeasurable: A Barakah Framework in Business",
+      "excerpt_id": "Angka menunjukkan banyak hal, tapi tidak semua hal. Ada dimensi keberkahan yang tidak muncul di neraca, tapi menentukan daya tahan dan kualitas organisasi dalam jangka panjang.",
+      "excerpt_en": "Numbers show many things, but not everything. There is a dimension of barakah that never appears on the balance sheet, but determines organizational resilience and quality in the long run.",
+      "category": "leadership",
+      "date": "2026-04-05",
+      "readtime_id": 9,
+      "readtime_en": 8,
+      "featured": false,
+      "cover_gradient": "linear-gradient(160deg,#2A1F0F,#5C4520)",
+      "cover_text": "LD",
+      "hero_image": "../articles-assets/framework-barakah-dalam-bisnis/hero.jpg",
+      "cover_image": "../articles-assets/framework-barakah-dalam-bisnis/hero.jpg"
+    },
+    {
+      "slug": "turnover-tinggi-bukan-masalah-hr",
+      "title_id": "Turnover Tinggi Bukan Masalah HR, Itu Masalah Keputusan",
+      "title_en": "High Turnover Is Not an HR Problem, It Is a Decision Problem",
+      "excerpt_id": "Setiap kali angka turnover naik, HR yang dipanggil. Padahal akar masalahnya hampir selalu bukan di HR. Ia ada di bagaimana keputusan dibuat, bagaimana struktur didesain, dan bagaimana pemimpin memperlakukan orang.",
+      "excerpt_en": "Every time turnover rises, HR gets called in. But the root cause is almost never in HR. It lives in how decisions are made, how structures are designed, and how leaders treat their people.",
+      "category": "hc-digital",
+      "date": "2026-04-01",
+      "readtime_id": 8,
+      "readtime_en": 7,
+      "featured": false,
+      "cover_gradient": "linear-gradient(160deg,#1A1F2E,#0A3D62)",
+      "cover_text": "TO",
+      "hero_image": "../articles-assets/turnover-tinggi-bukan-masalah-hr/hero.jpg",
+      "cover_image": "../articles-assets/turnover-tinggi-bukan-masalah-hr/hero.jpg"
+    }
+  ]
+}
